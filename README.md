@@ -47,6 +47,7 @@ Search engines, databases, and feeds for finding relevant work.
 - [AI-Powered-Literature-Review-Skills](https://github.com/stephenlzc/AI-Powered-Literature-Review-Skills) - Agent skill running an 8-phase literature review with browser-automated database search, deduplication, and GB/T 7714-2015 citations.
 - [ALMa](https://github.com/costantinoai/alma-library-manager) - Self-hosted paper discovery engine that recommends related work, tracks author feeds, and learns from your saves.
 - [ASReview](https://asreview.nl/) - Open-source AI-assisted screening for systematic reviews.
+- [CatalystScience](https://catalystai.bio/science.html?utm_source=github&utm_medium=community&utm_campaign=sci_2612) - Desktop assistant for literature, public data and analysis.
 - [Consensus](https://consensus.app/) - Search engine that extracts consensus answers directly from research papers.
 - [Dimensions](https://www.dimensions.ai/) - Scholarly research analytics database covering 164M+ publications.
 - [Elicit](https://elicit.com/) - AI research assistant that automates literature review, summarization, and data extraction.
