@@ -135,6 +135,7 @@ Citation graphs, topic maps, and clustering.
 
 Drafting, language polishing, and formatting for academic writing.
 
+- [Bibby](https://trybibby.com/) - AI research assistant that finds papers, verifies citations against source documents, and drafts citation-backed writing.
 - [CAJAL](https://github.com/Agnuxo1/CAJAL) - Local fine-tuned LLM (Qwen-based) for drafting IMRaD manuscripts offline, with arXiv/CrossRef citation validation.
 - [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
 - [Jenni AI](https://jenni.ai/) - Academic writing assistant with autocomplete grounded in your imported papers and built-in citation generation.
