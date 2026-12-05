@@ -78,6 +78,7 @@ Autonomous and semi-autonomous agents that plan, search, and synthesize.
 - [Lune Research](https://luneresearch.com) - MCP server grounding agents in full-text peer-reviewed papers, with two-way citation trails and verbatim claim verification.
 - [OpenDraft](https://github.com/federicodeponte/opendraft) - Open-source engine where AI agents research a topic and draft a cited paper from real academic sources.
 - [PaperQA2](https://github.com/Future-House/paper-qa) - Open-source RAG agent for high-accuracy Q&A over scientific PDFs with grounded citations.
+- [Researchzy](https://researchzy.com/) - Research agent on its own cloud machine: searches 250M papers, reads full texts, runs analyses, drafts write-ups.
 - [Stanford STORM](https://github.com/stanford-oval/storm) - LLM knowledge-curation system that researches a topic and writes a Wikipedia-style report with citations.
 
 <a id="reading--paper-qa"></a>
