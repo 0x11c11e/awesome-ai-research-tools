@@ -193,6 +193,7 @@ Capture and query research notes, highlights, and team knowledge.
 - [Reflect](https://reflect.app/) - Backlinked notes with AI for outlining, summaries, and voice transcription.
 - [Remio](https://remio.ai/) - Local-first AI knowledge base for querying research files, webpages, recordings, emails, and notes.
 - [ThoughtDAG](https://github.com/chenxiachan/thoughtdag) - Local-first research canvas for editing which conversation and document branches enter LLM context.
+- [YPipe](https://ypipe.com/) - Local-first neuro-symbolic AI platform by iunera for querying private research documents with scoped RAG (`KnowledgePipe Context`), compact local models, and verbatim span provenance.
 
 <a id="resources--trackers"></a>
 
