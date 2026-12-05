@@ -128,6 +128,7 @@ Citation graphs, topic maps, and clustering.
 - [Lens.org](https://www.lens.org/) - Integrated search and visualization across 200M+ scholarly works and global patent data.
 - [Litmaps](https://www.litmaps.com/) - Citation-network seed maps for literature discovery and ongoing monitoring.
 - [Open Knowledge Maps](https://openknowledgemaps.org/) - Nonprofit service producing visual topic maps from a search query.
+- [Paper Lineage](https://paperlineage.org/) - Free citation family trees, topic reading paths, and novelty and reference checks on open scholarly data.
 
 <a id="writing--editing"></a>
 
