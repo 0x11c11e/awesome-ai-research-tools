@@ -79,6 +79,7 @@ Autonomous and semi-autonomous agents that plan, search, and synthesize.
 - [OpenDraft](https://github.com/federicodeponte/opendraft) - Open-source engine where AI agents research a topic and draft a cited paper from real academic sources.
 - [PaperQA2](https://github.com/Future-House/paper-qa) - Open-source RAG agent for high-accuracy Q&A over scientific PDFs with grounded citations.
 - [Stanford STORM](https://github.com/stanford-oval/storm) - LLM knowledge-curation system that researches a topic and writes a Wikipedia-style report with citations.
+- [SpecStream](https://specstream.ai/search-api) - Live web search API ($1/1,000 fast, drop-in replacement for Google Custom Search JSON API before Jan 1, 2027), Extract API ($0.80/1,000), and MCP server.
 
 <a id="reading--paper-qa"></a>
 
