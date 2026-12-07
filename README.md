@@ -91,6 +91,7 @@ Chat with PDFs, summarize, and explain dense passages.
 - [AskYourPDF](https://askyourpdf.com/) - Chat with PDFs, with ChatGPT and Zotero integrations.
 - [ChatPDF](https://www.chatpdf.com/) - Chat with PDFs and other documents, with summary and writing add-ons.
 - [docAnalyzer](https://docanalyzer.ai/) - Multi-PDF question answering with cross-document comparison.
+- [Docr'd](https://getdocrd.com/ask-your-papers) - Research library that rebuilds scanned papers into searchable text and answers questions with page-linked cited passages.
 - [Explainpaper](https://www.explainpaper.com/) - Highlight passages of a paper to get plain-language AI explanations.
 - [Genei](https://www.genei.io/) - AI summarization of PDFs and webpages with built-in citation management.
 - [Humata](https://humata.ai/) - Document Q&A across uploaded PDFs with traceable inline citations.
