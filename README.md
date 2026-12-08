@@ -100,6 +100,7 @@ Chat with PDFs, summarize, and explain dense passages.
 - [OpenRead](https://www.openread.academy/home) - Reading platform with paper Q&A, related-paper graphs, and annotations.
 - [Scholarcy](https://www.scholarcy.com/) - Article summarizer that extracts key findings, references, and figures into structured cards.
 - [SciSummary](https://scisummary.com/) - Section-by-section AI summaries with figure interpretation and bulk processing.
+- [TwinRead](https://twinread.cloud/en/pubmed-reading#pmid=32678530) - Chrome extension for bilingual reading on PubMed and PubMed Central, with a guide to finding PMC full text.
 
 <a id="citation--reference-management"></a>
 
