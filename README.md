@@ -107,6 +107,7 @@ Chat with PDFs, summarize, and explain dense passages.
 
 Collect, organize, and format references.
 
+- [BibVera](https://bibvera.com) - Citation workspace for APA references, in-text citations and annotated bibliographies.
 - [ChatAcademia](https://www.chatacademia.com/) - Multi-database academic search agent across arXiv, PubMed, and Scholar with citation tools.
 - [Citely](https://citely.ai/) - AI citation checker and academic source finder for verifying references and claims.
 - [CiteMe](https://citeme.app/) - AI citation generator searching 8+ databases (OpenAlex, PubMed, Semantic Scholar) in 40+ styles, with Word/Docs add-ins.
