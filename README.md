@@ -135,6 +135,7 @@ Citation graphs, topic maps, and clustering.
 
 Drafting, language polishing, and formatting for academic writing.
 
+- [Alfred Scholar](https://www.alfredscholar.com/) - Research workspace for paper Q&A with citations, eight research agents, and LaTeX manuscript editing.
 - [CAJAL](https://github.com/Agnuxo1/CAJAL) - Local fine-tuned LLM (Qwen-based) for drafting IMRaD manuscripts offline, with arXiv/CrossRef citation validation.
 - [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
 - [Jenni AI](https://jenni.ai/) - Academic writing assistant with autocomplete grounded in your imported papers and built-in citation generation.
