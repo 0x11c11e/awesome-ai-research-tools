@@ -177,6 +177,7 @@ Speech-to-text, OCR, and audio/video understanding.
 Open scholarly graphs and corpora for builders and meta-researchers.
 
 - [CORE](https://core.ac.uk/) - World's largest open-access full-text corpus (449M papers) with search UI, API, and bulk datasets.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - CC BY 4.0 multilingual health corpus with zero-auth OpenAPI 3.1, knowledge graph, and Remote MCP.
 - [OpenAlex](https://openalex.org/) - Free open scholarly index of 313M+ works with a fully open JSON API.
 - [Semantic Scholar API](https://www.semanticscholar.org/product/api) - Free academic-graph API covering 234M+ papers, citations, authors, and SPECTER2 embeddings.
 
