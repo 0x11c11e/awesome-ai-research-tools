@@ -27,6 +27,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 - [Citation & Reference Management](#citation--reference-management)
 - [Citation Networks & Visualization](#citation-networks--visualization)
 - [Writing & Editing](#writing--editing)
+- [AI Humanizers](#ai-humanizers)
 - [Data Analysis & Notebooks](#data-analysis--notebooks)
 - [Transcription & Multimodal](#transcription--multimodal)
 - [Open Datasets & APIs](#open-datasets--apis)
@@ -136,7 +137,6 @@ Citation graphs, topic maps, and clustering.
 Drafting, language polishing, and formatting for academic writing.
 
 - [CAJAL](https://github.com/Agnuxo1/CAJAL) - Local fine-tuned LLM (Qwen-based) for drafting IMRaD manuscripts offline, with arXiv/CrossRef citation validation.
-- [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
 - [Jenni AI](https://jenni.ai/) - Academic writing assistant with autocomplete grounded in your imported papers and built-in citation generation.
 - [Kvire](https://www.kvire.com/) - AI peer-reviewer for academic drafts that flags logical fallacies, hedging, and missing citations with corpus-backed evidence.
 - [Lex](https://lex.page/) - AI-assisted document editor for collaborative writing with grounded suggestions and editing commands.
@@ -146,6 +146,14 @@ Drafting, language polishing, and formatting for academic writing.
 - [SciSpace](https://scispace.com/) - AI research assistant for literature review, paper formatting, and writing (formerly Typeset).
 - [Wordvice AI](https://wordvice.ai/) - Grammar, proofread, paraphrase, and summarize tools tuned for academic writing.
 - [Writefull](https://writefull.com/) - Academic writing and editing assistant with Word and Overleaf plugins.
+
+<a id="ai-humanizers"></a>
+
+## AI Humanizers
+
+Rewrite AI-assisted drafts toward natural academic style.
+
+- [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
 
 <a id="data-analysis--notebooks"></a>
 
