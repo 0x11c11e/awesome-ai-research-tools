@@ -28,6 +28,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 - [Citation Networks & Visualization](#citation-networks--visualization)
 - [Writing & Editing](#writing--editing)
 - [AI Humanizers](#ai-humanizers)
+- [Publishing & Dissemination](#publishing--dissemination)
 - [Data Analysis & Notebooks](#data-analysis--notebooks)
 - [Transcription & Multimodal](#transcription--multimodal)
 - [Open Datasets & APIs](#open-datasets--apis)
@@ -88,7 +89,6 @@ Autonomous and semi-autonomous agents that plan, search, and synthesize.
 Chat with PDFs, summarize, and explain dense passages.
 
 - [Adobe Acrobat AI Assistant](https://www.adobe.com/acrobat/online/ai-chat-pdf.html) - In-PDF chat, summaries, and citation tracing inside Acrobat.
-- [Amplify by ResearchBunny](https://www.researchamplify.com/) - Turns a paper's PDF into a video abstract, audio brief, and infographic, with an embeddable Q&A widget.
 - [Anara](https://anara.com/) - AI workspace for PDFs and lectures with source-linked citations (formerly Unriddle).
 - [AskYourPDF](https://askyourpdf.com/) - Chat with PDFs, with ChatGPT and Zotero integrations.
 - [ChatPDF](https://www.chatpdf.com/) - Chat with PDFs and other documents, with summary and writing add-ons.
@@ -157,6 +157,14 @@ Drafting, language polishing, and formatting for academic writing.
 Rewrite AI-assisted drafts toward natural academic style.
 
 - [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
+
+<a id="publishing--dissemination"></a>
+
+## Publishing & Dissemination
+
+Choose where to publish and share finished work.
+
+- [Amplify by ResearchBunny](https://www.researchamplify.com/) - Turns a paper's PDF into a video abstract, audio brief, and infographic, with an embeddable Q&A widget.
 
 <a id="data-analysis--notebooks"></a>
 
