@@ -51,6 +51,7 @@ Search engines, databases, and feeds for finding relevant work.
 - [Dimensions](https://www.dimensions.ai/) - Scholarly research analytics database covering 164M+ publications.
 - [Elicit](https://elicit.com/) - AI research assistant that automates literature review, summarization, and data extraction.
 - [Hugging Face Papers](https://huggingface.co/papers/trending) - Daily trending machine-learning papers with linked code and discussion (replaces Papers With Code).
+- [HypePaper](https://hypepaper.app/) - Per-benchmark SOTA tracker with source papers, analyses of new arXiv papers, and code status; freemium.
 - [Keenious](https://keenious.com/) - Suggests relevant papers from the document you are writing in Word or Docs.
 - [Paper Digest](https://www.paperdigest.org/) - Generates literature reviews, paper summaries, and daily research digests with per-sentence citations.
 - [Paperguide](https://paperguide.ai/) - AI search across 200M papers with deep-research reports and reference management.
