@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-132-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-133-2ea44f.svg)](#contents)
 
 </div>
 
@@ -58,6 +58,7 @@ Search engines, databases, and feeds for finding relevant work.
 - [Keenious](https://keenious.com/) - Suggests relevant papers from the document you are writing in Word or Docs.
 - [Lit Review Outline](https://www.literaturereviewai.online/) - Builds literature review outlines from a topic or your PDFs, with page-numbered quotes and matrix export; beta.
 - [LiterView](https://www.literview.com/) - Feed of new journal articles by social-science subfield, with a library for saved PDFs, highlights, and notes.
+- [LitSynth](https://litsynth.ai/) - Retrieves and screens biomedical papers, then drafts literature reviews from user-selected evidence with traceable citations.
 - [Paper Digest](https://www.paperdigest.org/) - Generates literature reviews, paper summaries, and daily research digests with per-sentence citations.
 - [Paper Radar](https://github.com/Eliot5566/paper-radar) - Scores new arXiv, bioRxiv, and PubMed papers against plain-English interests and publishes daily pages and RSS.
 - [Paperguide](https://paperguide.ai/) - AI search across 200M papers with deep-research reports and reference management.
@@ -271,7 +272,7 @@ Added since the May 2026 refresh:
 
 | Category              | Added                                                                                                                                                         |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, Lit Review Outline, LiterView, Paper Radar, Papers, SixSentences, Vellum                    |
+| Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, Lit Review Outline, LiterView, LitSynth, Paper Radar, Papers, SixSentences, Vellum          |
 | Research agents       | AgentFEM MCP, arXiv MCP Server, AutoResearch, CatalystScience, Firecrawl Alexandria Research Index, Jacobian, Lune Research, OpenDraft, Researchzy, TheoremOS |
 | Reading & Q&A         | Bifolo, Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                                      |
 | Citation & references | Citation Format Checker, CitationLX, Citely, LitSource, VerifyCites                                                                                           |
