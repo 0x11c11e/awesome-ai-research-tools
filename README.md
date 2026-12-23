@@ -27,6 +27,8 @@ A curated list of AI-powered tools for academic and scientific research — refr
 - [Citation & Reference Management](#citation--reference-management)
 - [Citation Networks & Visualization](#citation-networks--visualization)
 - [Writing & Editing](#writing--editing)
+- [AI Humanizers](#ai-humanizers)
+- [Publishing & Dissemination](#publishing--dissemination)
 - [Data Analysis & Notebooks](#data-analysis--notebooks)
 - [Transcription & Multimodal](#transcription--multimodal)
 - [Open Datasets & APIs](#open-datasets--apis)
@@ -46,13 +48,16 @@ Search engines, databases, and feeds for finding relevant work.
 - [Ai2 Asta](https://asta.allen.ai) - Allen AI's agentic ecosystem for scholarly Q&A and evidence-grounded literature synthesis.
 - [AI-Powered-Literature-Review-Skills](https://github.com/stephenlzc/AI-Powered-Literature-Review-Skills) - Agent skill running an 8-phase literature review with browser-automated database search, deduplication, and GB/T 7714-2015 citations.
 - [ALMa](https://github.com/costantinoai/alma-library-manager) - Self-hosted paper discovery engine that recommends related work, tracks author feeds, and learns from your saves.
+- [arXiv TLDR](https://arxivtldr.org/) - Summaries of new arXiv papers with key contributions, a weekly digest, and a browser extension.
 - [ASReview](https://asreview.nl/) - Open-source AI-assisted screening for systematic reviews.
 - [Consensus](https://consensus.app/) - Search engine that extracts consensus answers directly from research papers.
 - [Dimensions](https://www.dimensions.ai/) - Scholarly research analytics database covering 164M+ publications.
 - [Elicit](https://elicit.com/) - AI research assistant that automates literature review, summarization, and data extraction.
 - [Hugging Face Papers](https://huggingface.co/papers/trending) - Daily trending machine-learning papers with linked code and discussion (replaces Papers With Code).
 - [Keenious](https://keenious.com/) - Suggests relevant papers from the document you are writing in Word or Docs.
+- [LiterView](https://www.literview.com/) - Feed of new journal articles by social-science subfield, with a library for saved PDFs, highlights, and notes.
 - [Paper Digest](https://www.paperdigest.org/) - Generates literature reviews, paper summaries, and daily research digests with per-sentence citations.
+- [Paper Radar](https://github.com/Eliot5566/paper-radar) - Scores new arXiv, bioRxiv, and PubMed papers against plain-English interests and publishes daily pages and RSS.
 - [Paperguide](https://paperguide.ai/) - AI search across 200M papers with deep-research reports and reference management.
 - [Papers](https://papers.app.nz/) - GPU-accelerated semantic search linking each paper to its code, methods, and datasets.
 - [Perlego AI Researcher](https://www.perlego.com/ai-researcher) - Smart Search over 1M+ academic textbooks.
@@ -71,14 +76,18 @@ Search engines, databases, and feeds for finding relevant work.
 Autonomous and semi-autonomous agents that plan, search, and synthesize.
 
 - [arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) - MCP server giving LLM clients arXiv search, paper download/read, and Semantic Scholar citation lookups.
+- [AutoResearch](https://autoresearch.me/en/) - Takes a research question through literature search, code, experiments and a paper draft; private beta by application.
 - [BGPT](https://bgpt.pro/) - REST/Python and MCP scientific-paper search returning structured full-text evidence: methods, limitations, conflicts of interest, and quality scores.
+- [CatalystScience](https://catalystai.bio/science.html) - Desktop research assistant for life sciences: sourced literature reviews, public database lookups and local Python data analysis.
 - [Edison Kosmos](https://www.edisonscientific.com/) - Multi-agent platform (ex-FutureHouse) running parallel research tasks across literature and datasets.
+- [Firecrawl Alexandria Research Index](https://alexandria.firecrawl.dev/providers/firecrawl-research-index) - API and MCP tools that search PubMed, bioRxiv, medRxiv, and arXiv, read full-text passages, and follow citations.
 - [Iris.ai](https://iris.ai/) - Enterprise agentic RAG platform for ingesting and analyzing scientific documents.
 - [Jacobian](https://github.com/morluto/jacobian) - MCP server and Python library for exact mathematical computation and conjecture testing.
 - [Lune Research](https://luneresearch.com) - MCP server grounding agents in full-text peer-reviewed papers, with two-way citation trails and verbatim claim verification.
 - [OpenDraft](https://github.com/federicodeponte/opendraft) - Open-source engine where AI agents research a topic and draft a cited paper from real academic sources.
 - [PaperQA2](https://github.com/Future-House/paper-qa) - Open-source RAG agent for high-accuracy Q&A over scientific PDFs with grounded citations.
 - [Stanford STORM](https://github.com/stanford-oval/storm) - LLM knowledge-curation system that researches a topic and writes a Wikipedia-style report with citations.
+- [TheoremOS](https://theoremos.huggingmath.com/en/) - Workbench for guiding Lean 4 proof agents through editable plans and inspecting failed candidates.
 
 <a id="reading--paper-qa"></a>
 
@@ -94,12 +103,16 @@ Chat with PDFs, summarize, and explain dense passages.
 - [Explainpaper](https://www.explainpaper.com/) - Highlight passages of a paper to get plain-language AI explanations.
 - [Genei](https://www.genei.io/) - AI summarization of PDFs and webpages with built-in citation management.
 - [Humata](https://humata.ai/) - Document Q&A across uploaded PDFs with traceable inline citations.
-- [iSomor](https://tryisomor.com/en/use-cases/research-paper-translation) - Translates text-based PDF papers with layout preserved, side-by-side reading, and bilingual PDF export.
 - [Logically](https://logically.app/) - AI research assistant combining reference manager, document Q&A, and citation-backed writing (formerly Afforai).
 - [Nujan](https://nujan.app/) - Dual-pane paper reader that explains methodology and formulas, with AI chat across papers side by side.
+- [Omphalis](https://omphalis.ai) - Reading workspace that explains passages beside the source, with shared margins for labs and Zotero/BibTeX export.
+- [Onhand](https://useonhand.com/) - Open-source browser extension that answers questions about a paper or webpage by highlighting the supporting passages.
 - [OpenRead](https://www.openread.academy/home) - Reading platform with paper Q&A, related-paper graphs, and annotations.
+- [PaperFlow](https://paperflow.one/) - Translates text-based research PDFs into reading views and reusable notes with Markdown export.
 - [Scholarcy](https://www.scholarcy.com/) - Article summarizer that extracts key findings, references, and figures into structured cards.
 - [SciSummary](https://scisummary.com/) - Section-by-section AI summaries with figure interpretation and bulk processing.
+- [SummarizePaper](https://www.summarizepaper.com/) - Summaries and paper Q&A for arXiv, bioRxiv and medRxiv preprints, with daily alerts and a bibliography checker.
+- [TextFold](https://github.com/chenxiachan/textfold) - Open-source reader that folds papers and web pages into five levels, from AI overview to original text.
 
 <a id="citation--reference-management"></a>
 
@@ -110,8 +123,10 @@ Collect, organize, and format references.
 - [ChatAcademia](https://www.chatacademia.com/) - Multi-database academic search agent across arXiv, PubMed, and Scholar with citation tools.
 - [Citely](https://citely.ai/) - AI citation checker and academic source finder for verifying references and claims.
 - [CiteMe](https://citeme.app/) - AI citation generator searching 8+ databases (OpenAlex, PubMed, Semantic Scholar) in 40+ styles, with Word/Docs add-ins.
+- [LitSource](https://litsource.net/) - Finds candidate papers for biomedical claims and checks reference lists against PubMed, Crossref and OpenAlex records.
 - [Paperpile](https://paperpile.com/) - Reference manager with native Google Docs and Word integration.
 - [Sourcely](https://sourcely.net/) - Paste text and find supporting academic sources, exporting in APA/MLA/Chicago/IEEE.
+- [VerifyCites](https://verifycites.com/papers/) - Open-source, in-browser checker that flags citations it cannot find, mismatched details, and retracted papers.
 - [Zotero](https://www.zotero.org/) - Open-source reference manager with web, desktop, and mobile clients.
 
 <a id="citation-networks--visualization"></a>
@@ -135,18 +150,39 @@ Citation graphs, topic maps, and clustering.
 
 Drafting, language polishing, and formatting for academic writing.
 
-- [Bibby](https://trybibby.com/) - AI research assistant that finds papers, verifies citations against source documents, and drafts citation-backed writing.
-- [CAJAL](https://github.com/Agnuxo1/CAJAL) - Local fine-tuned LLM (Qwen-based) for drafting IMRaD manuscripts offline, with arXiv/CrossRef citation validation.
-- [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
+- [Bibby](https://trybibby.com/) - Online LaTeX editor with an AI agent that finds papers, checks citations against sources and reviews drafts.
 - [Jenni AI](https://jenni.ai/) - Academic writing assistant with autocomplete grounded in your imported papers and built-in citation generation.
 - [Kvire](https://www.kvire.com/) - AI peer-reviewer for academic drafts that flags logical fallacies, hedging, and missing citations with corpus-backed evidence.
 - [Lex](https://lex.page/) - AI-assisted document editor for collaborative writing with grounded suggestions and editing commands.
+- [Oleafly](https://oleafly.com) - Open-source LaTeX, Typst and Markdown editor for papers and theses, with live collaboration and AI agents.
+- [Overleaf MCP](https://github.com/yangzichao/mcp-server-overleaf) - MCP server that lets AI clients read, edit and compile Overleaf manuscripts, stopping on conflicting co-author edits.
+- [Paper Review](https://purplelink.llc/tools/paper-review/) - Pre-submission manuscript review by seven AI reviewers, with CrossRef reference checks and an annotated PDF.
 - [PaperClaw](https://marketplace.visualstudio.com/items?itemName=agnuxo1.paperclaw) - VS Code extension that drafts IMRaD manuscripts locally via Ollama with Semantic Scholar–cross-referenced citations and LaTeX export.
 - [Prism](https://openai.com/prism/) - Free AI-native LaTeX workspace for scientific writing, collaboration, literature search, and citation support.
 - [ScholarCopilot](https://github.com/TIGER-AI-Lab/ScholarCopilot) - Generates academic prose and retrieves citations through a jointly trained language model.
+- [ScholarSpec](https://scholarspec.com/) - Formats Word manuscripts and theses to journal and university guidelines.
+- [Scientific Figure](https://scientificfigure.com/) - Draws scientific illustrations, graphical abstracts, plots, and conference posters from a text prompt, sketch, or PDF.
 - [SciSpace](https://scispace.com/) - AI research assistant for literature review, paper formatting, and writing (formerly Typeset).
 - [Wordvice AI](https://wordvice.ai/) - Grammar, proofread, paraphrase, and summarize tools tuned for academic writing.
 - [Writefull](https://writefull.com/) - Academic writing and editing assistant with Word and Overleaf plugins.
+
+<a id="ai-humanizers"></a>
+
+## AI Humanizers
+
+Rewrite AI-assisted drafts toward natural academic style.
+
+- [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
+- [HumanPen](https://humanpen.net) - Document-level humanizer for DOCX and PPTX that rewrites AI-flagged passages while keeping citations, formulas and layout.
+
+<a id="publishing--dissemination"></a>
+
+## Publishing & Dissemination
+
+Choose where to publish and share finished work.
+
+- [Amplify by ResearchBunny](https://www.researchamplify.com/) - Turns a paper's PDF into a video abstract, audio brief, and infographic, with an embeddable Q&A widget.
+- [JournalCompass](https://journalcompass.com/en/) - Compares journals by quartile, impact factor, review time and APC, and suggests journals from your abstract.
 
 <a id="data-analysis--notebooks"></a>
 
@@ -168,6 +204,7 @@ Speech-to-text, OCR, and audio/video understanding.
 - [Deepgram](https://www.deepgram.com/) - Speech-to-text and voice AI APIs including the multilingual Flux conversational model.
 - [Mathpix](https://mathpix.com/) - OCR for math, chemistry, tables, and handwriting; converts PDFs to LaTeX, Markdown, and DOCX.
 - [Otter.ai](https://otter.ai/) - Real-time meeting transcription with speaker recognition and chat over transcripts.
+- [Spirelight Transcription](https://students.spirelight.ai/en) - Interview transcription with speakers and timestamps, in-browser correction, Word/SRT export, and coding of passages for qualitative analysis.
 - [tl;dv](https://tldv.io/) - Auto-joining notetaker for Zoom, Meet, and Teams with summaries in 30+ languages.
 - [Transkriptor](https://transkriptor.com/) - AI audio/video transcription in 100+ languages.
 
@@ -179,6 +216,7 @@ Open scholarly graphs and corpora for builders and meta-researchers.
 
 - [CORE](https://core.ac.uk/) - World's largest open-access full-text corpus (449M papers) with search UI, API, and bulk datasets.
 - [OpenAlex](https://openalex.org/) - Free open scholarly index of 313M+ works with a fully open JSON API.
+- [Scigantic](https://scigantic.com/developers) - Free search API and MCP server over 8,000+ public scientific datasets, with schema cards and loading code.
 - [Semantic Scholar API](https://www.semanticscholar.org/product/api) - Free academic-graph API covering 234M+ papers, citations, authors, and SPECTER2 embeddings.
 
 <a id="notes--knowledge-management"></a>
@@ -192,7 +230,7 @@ Capture and query research notes, highlights, and team knowledge.
 - [Notion AI](https://www.notion.com/product/ai) - In-Notion AI for summarizing notes, drafting, and querying research databases.
 - [Onyx](https://www.onyx.app/) - Open-source enterprise search and RAG over your team's knowledge (formerly Danswer).
 - [Reflect](https://reflect.app/) - Backlinked notes with AI for outlining, summaries, and voice transcription.
-- [Remio](https://remio.ai/) - Local-first AI knowledge base for querying research files, webpages, recordings, emails, and notes.
+- [remio](https://remio.ai/) - Local-first AI knowledge base for querying research files, webpages, recordings, emails, and notes.
 - [ThoughtDAG](https://github.com/chenxiachan/thoughtdag) - Local-first research canvas for editing which conversation and document branches enter LLM context.
 
 <a id="resources--trackers"></a>
@@ -201,6 +239,7 @@ Capture and query research notes, highlights, and team knowledge.
 
 Curated guides and trackers cataloguing AI tools and methodologies for research.
 
+- [AI Science Tracker](https://aisciencetracker.org/) - Open catalog of AI-enabled scientific discoveries, each linked to its original source, with API and MCP server.
 - [Generative AI Product Tracker (Ithaka S+R)](https://sr.ithaka.org/our-work/generative-ai-product-tracker/) - Living Airtable tracker of generative-AI products marketed to higher-ed teaching, learning, and research.
 - [MIDAS Generative AI for Research Guide](https://midas.umich.edu/research/generative-ai-hub/generative-ai-for-research-guide/) - University of Michigan curated guide to GenAI tools for literature search, analysis, and ideation.
 - [Systematic Review Toolbox](https://systematicreviewtools.com/) - Searchable catalogue of 235+ tools supporting systematic reviews and evidence synthesis.
@@ -220,8 +259,8 @@ The most notable additions in this refresh:
 | Reading & Q&A         | Anara, Humata, Logically (ex-Afforai), Scholarcy, SciSummary, Adobe Acrobat AI         |
 | Citation & references | CiteMe, Sourcely, ChatAcademia                                                         |
 | Open data & APIs      | OpenAlex, Semantic Scholar API, CORE, Lens.org                                         |
-| Writing & critique    | CAJAL (local IMRaD), Jenni AI, Kvire (AI peer-review), Lex, PaperClaw (VS Code), Prism |
-| Notes & knowledge     | NotebookLM, Onyx (ex-Danswer), Reflect, Notion AI, Remio                               |
+| Writing & critique    | Jenni AI, Kvire (AI peer-review), Lex, PaperClaw (VS Code), Prism                      |
+| Notes & knowledge     | NotebookLM, Onyx (ex-Danswer), Reflect, Notion AI, remio                               |
 | Resources & trackers  | Ithaka S+R GenAI Tracker, MIDAS Guide, Systematic Review Toolbox                       |
 
 Removed in this refresh: tools that went offline (AnySummary, ProDream, Synthesis.ai, Lateral, Phind) or pivoted away from research use cases (Bearly, Textero, DataSeer industrial). CoralAI was unreachable at audit time but may be transient — open an issue if you have current information. Several URLs were updated to current homes (Elicit, Research Rabbit, Inciteful, SciSpace, Hugging Face Papers, Onyx).
