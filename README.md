@@ -101,9 +101,9 @@ Chat with PDFs, summarize, and explain dense passages.
 - [Humata](https://humata.ai/) - Document Q&A across uploaded PDFs with traceable inline citations.
 - [Logically](https://logically.app/) - AI research assistant combining reference manager, document Q&A, and citation-backed writing (formerly Afforai).
 - [Nujan](https://nujan.app/) - Dual-pane paper reader that explains methodology and formulas, with AI chat across papers side by side.
+- [Omphalis](https://omphalis.ai) - Reading workspace that explains passages beside the source, with shared margins for labs and Zotero/BibTeX export.
 - [Onhand](https://useonhand.com/) - Open-source browser extension that answers questions about a paper or webpage by highlighting the supporting passages.
 - [OpenRead](https://www.openread.academy/home) - Reading platform with paper Q&A, related-paper graphs, and annotations.
-- [Omphalis](https://omphalis.ai) - Workspace to finish dense papers, articles, podcasts and video; mark passages and keep notes on the source.
 - [Scholarcy](https://www.scholarcy.com/) - Article summarizer that extracts key findings, references, and figures into structured cards.
 - [SciSummary](https://scisummary.com/) - Section-by-section AI summaries with figure interpretation and bulk processing.
 - [SummarizePaper](https://www.summarizepaper.com/) - Summaries and paper Q&A for arXiv, bioRxiv and medRxiv preprints, with daily alerts and a bibliography checker.
