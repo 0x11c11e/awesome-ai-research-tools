@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-128-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-129-2ea44f.svg)](#contents)
 
 </div>
 
@@ -215,6 +215,7 @@ Speech-to-text, OCR, and audio/video understanding.
 
 - [AssemblyAI](https://www.assemblyai.com/) - Speech-to-text API with diarization, multilingual transcription, and audio understanding.
 - [Deepgram](https://www.deepgram.com/) - Speech-to-text and voice AI APIs including the multilingual Flux conversational model.
+- [Doc2X](https://doc2x.com/) - Converts PDFs and scans to Markdown, LaTeX or Word with formulas and tables intact, plus layout-preserving translation.
 - [Mathpix](https://mathpix.com/) - OCR for math, chemistry, tables, and handwriting; converts PDFs to LaTeX, Markdown, and DOCX.
 - [Otter.ai](https://otter.ai/) - Real-time meeting transcription with speaker recognition and chat over transcripts.
 - [Spirelight Transcription](https://students.spirelight.ai/en) - Interview transcription with speakers and timestamps, in-browser correction, Word/SRT export, and coding of passages for qualitative analysis.
@@ -276,7 +277,7 @@ Added since the May 2026 refresh:
 | AI humanizers         | EndSchool, humanize-mba-text-skill, HumanPen                                                                                                    |
 | Publishing            | Amplify by ResearchBunny, JournalCompass                                                                                                        |
 | Data analysis         | graph2table                                                                                                                                     |
-| Transcription         | Spirelight Transcription                                                                                                                        |
+| Transcription         | Doc2X, Spirelight Transcription                                                                                                                 |
 | Open data & APIs      | Scigantic                                                                                                                                       |
 | Notes & knowledge     | Nodus, remio, ThoughtDAG                                                                                                                        |
 | Resources & trackers  | AI Science Tracker                                                                                                                              |
