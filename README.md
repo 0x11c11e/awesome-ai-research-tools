@@ -222,6 +222,7 @@ Tools for analyzing research data with AI assistance.
 Speech-to-text, OCR, and audio/video understanding.
 
 - [AssemblyAI](https://www.assemblyai.com/) - Speech-to-text API with diarization, multilingual transcription, and audio understanding.
+- [Cue by Sophon](https://heycue.io/) - Local-first macOS and Windows app for bot-free meeting notes, interview transcription, and on-device Gemma 4 processing.
 - [Deepgram](https://www.deepgram.com/) - Speech-to-text and voice AI APIs including the multilingual Flux conversational model.
 - [Doc2X](https://doc2x.com/) - Converts PDFs and scans to Markdown, LaTeX or Word with formulas and tables intact, plus layout-preserving translation.
 - [Mathpix](https://mathpix.com/) - OCR for math, chemistry, tables, and handwriting; converts PDFs to LaTeX, Markdown, and DOCX.
