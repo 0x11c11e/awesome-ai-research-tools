@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-127-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-128-2ea44f.svg)](#contents)
 
 </div>
 
@@ -102,6 +102,7 @@ Chat with PDFs, summarize, and explain dense passages.
 - [Adobe Acrobat AI Assistant](https://www.adobe.com/acrobat/online/ai-chat-pdf.html) - In-PDF chat, summaries, and citation tracing inside Acrobat.
 - [Anara](https://anara.com/) - AI workspace for PDFs and lectures with source-linked citations (formerly Unriddle).
 - [AskYourPDF](https://askyourpdf.com/) - Chat with PDFs, with ChatGPT and Zotero integrations.
+- [Bifolo](https://bifolo.com/use-cases/research-paper-translation) - Translates digital and scanned research PDFs while preserving layout, with side-by-side comparison and bilingual PDF export.
 - [ChatPDF](https://www.chatpdf.com/) - Chat with PDFs and other documents, with summary and writing add-ons.
 - [docAnalyzer](https://docanalyzer.ai/) - Multi-PDF question answering with cross-document comparison.
 - [Docr'd](https://getdocrd.com/ask-your-papers) - Research library that rebuilds scanned papers into searchable text and answers questions with page-linked cited passages.
@@ -268,7 +269,7 @@ Added since the May 2026 refresh:
 | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
 | Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, LiterView, Paper Radar, Papers, SixSentences, Vellum                          |
 | Research agents       | arXiv MCP Server, AutoResearch, CatalystScience, Firecrawl Alexandria Research Index, Jacobian, Lune Research, OpenDraft, Researchzy, TheoremOS |
-| Reading & Q&A         | Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                                |
+| Reading & Q&A         | Bifolo, Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                        |
 | Citation & references | Citation Format Checker, Citely, LitSource, VerifyCites                                                                                         |
 | Citation networks     | Paper Lineage                                                                                                                                   |
 | Writing & editing     | Alfred Scholar, Bibby, Multilo, Oleafly, Overleaf MCP, Paper Review, ScholarCopilot, ScholarSpec, Scientific Figure                             |
