@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-76-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-126-2ea44f.svg)](#contents)
 
 </div>
 
@@ -34,7 +34,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 - [Open Datasets & APIs](#open-datasets--apis)
 - [Notes & Knowledge Management](#notes--knowledge-management)
 - [Resources & Trackers](#resources--trackers)
-- [Recently Added (May 2026)](#recently-added-may-2026)
+- [Recently Added (December 2026)](#recently-added-december-2026)
 
 ---
 
@@ -257,24 +257,29 @@ Curated guides and trackers cataloguing AI tools and methodologies for research.
 
 ---
 
-<a id="recently-added-may-2026"></a>
+<a id="recently-added-december-2026"></a>
 
-## Recently Added (May 2026)
+## Recently Added (December 2026)
 
-The most notable additions in this refresh:
+Added since the May 2026 refresh:
 
-| Category              | Highlights                                                                             |
-| --------------------- | -------------------------------------------------------------------------------------- |
-| Discovery             | Paperguide, Paper Digest, Perplexity, R Discovery, Semantic Scholar                    |
-| Research agents       | Stanford STORM, PaperQA2, Edison Kosmos, Undermind, Ai2 Asta, BGPT, arXiv MCP Server   |
-| Reading & Q&A         | Anara, Humata, Logically (ex-Afforai), Scholarcy, SciSummary, Adobe Acrobat AI         |
-| Citation & references | CiteMe, Sourcely, ChatAcademia                                                         |
-| Open data & APIs      | OpenAlex, Semantic Scholar API, CORE, Lens.org                                         |
-| Writing & critique    | Jenni AI, Kvire (AI peer-review), Lex, PaperClaw (VS Code), Prism                      |
-| Notes & knowledge     | NotebookLM, Onyx (ex-Danswer), Reflect, Notion AI, remio                               |
-| Resources & trackers  | Ithaka S+R GenAI Tracker, MIDAS Guide, Systematic Review Toolbox                       |
+| Category              | Added                                                                                                                                           |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, LiterView, Paper Radar, Papers, Vellum                                        |
+| Research agents       | arXiv MCP Server, AutoResearch, CatalystScience, Firecrawl Alexandria Research Index, Jacobian, Lune Research, OpenDraft, Researchzy, TheoremOS |
+| Reading & Q&A         | Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                                |
+| Citation & references | Citation Format Checker, Citely, LitSource, VerifyCites                                                                                         |
+| Citation networks     | Paper Lineage                                                                                                                                   |
+| Writing & editing     | Alfred Scholar, Bibby, Multilo, Oleafly, Overleaf MCP, Paper Review, ScholarCopilot, ScholarSpec, Scientific Figure                             |
+| AI humanizers         | EndSchool, humanize-mba-text-skill, HumanPen                                                                                                    |
+| Publishing            | Amplify by ResearchBunny, JournalCompass                                                                                                        |
+| Data analysis         | graph2table                                                                                                                                     |
+| Transcription         | Spirelight Transcription                                                                                                                        |
+| Open data & APIs      | Scigantic                                                                                                                                       |
+| Notes & knowledge     | Nodus, remio, ThoughtDAG                                                                                                                        |
+| Resources & trackers  | AI Science Tracker                                                                                                                              |
 
-Removed in this refresh: tools that went offline (AnySummary, ProDream, Synthesis.ai, Lateral, Phind) or pivoted away from research use cases (Bearly, Textero, DataSeer industrial). CoralAI was unreachable at audit time but may be transient — open an issue if you have current information. Several URLs were updated to current homes (Elicit, Research Rabbit, Inciteful, SciSpace, Hugging Face Papers, Onyx).
+Removed since the May refresh: ResearchBuddy in June, and CAJAL and iSomor in December after their links began returning 404.
 
 ---
 
