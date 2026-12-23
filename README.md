@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-136-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-137-2ea44f.svg)](#contents)
 
 </div>
 
@@ -72,6 +72,7 @@ Search engines, databases, and feeds for finding relevant work.
 - [Semantic Scholar](https://www.semanticscholar.org/) - Free AI-powered academic search with TLDR summaries, citation context, libraries, and recommendation feeds.
 - [SixSentences](https://github.com/SomnaiseResearch/sixsentences) - Open-source, self-hostable research workspace with boolean scholarly search, screening, data analysis, and manuscript writing; alpha release.
 - [Suppr](https://suppr.wilddata.cn/) - Chinese-language AI literature workspace with PubMed search, paper translation, deep-research summaries, and a Zotero plugin.
+- [TongXue MedResearch](https://medresearchai.com/tools) - Free in-browser tools for systematic reviews: PRISMA 2020 diagrams, risk-of-bias and forest plots, sample size, PubMed queries.
 - [Undermind](https://undermind.ai/) - Iterative deep-search agent that finds relevant papers across millions of sources.
 - [Vellum](https://vellum.samuelzhu.xyz) - CS and AI literature screening with verbatim excerpts and 60 free scientometric field guides.
 
@@ -273,21 +274,21 @@ Curated guides and trackers cataloguing AI tools and methodologies for research.
 
 Added since the May 2026 refresh:
 
-| Category              | Added                                                                                                                                                                         |
-| --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, Lit Review Outline, LiterView, LitSynth, Paper Radar, Papers, ResearchPal, SixSentences, Vellum             |
-| Research agents       | AgentFEM MCP, arXiv MCP Server, AutoResearch, CatalystScience, Firecrawl Alexandria Research Index, Jacobian, Lune Research, MedResearch AI, OpenDraft, Researchzy, TheoremOS |
-| Reading & Q&A         | Bifolo, Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                                                      |
-| Citation & references | Citation Format Checker, CitationLX, Citely, LitSource, VerifyCites                                                                                                           |
-| Citation networks     | Paper Lineage                                                                                                                                                                 |
-| Writing & editing     | Alfred Scholar, Bibby, Multilo, Oleafly, Overleaf MCP, Paper Review, ScholarCopilot, ScholarSpec, Scientific Figure                                                           |
-| AI humanizers         | EndSchool, humanize-mba-text-skill, HumanPen                                                                                                                                  |
-| Publishing            | Amplify by ResearchBunny, JournalCompass                                                                                                                                      |
-| Data analysis         | DataLumio, graph2table                                                                                                                                                        |
-| Transcription         | Doc2X, Spirelight Transcription                                                                                                                                               |
-| Open data & APIs      | Scigantic                                                                                                                                                                     |
-| Notes & knowledge     | Nodus, remio, ThoughtDAG                                                                                                                                                      |
-| Resources & trackers  | AI Science Tracker                                                                                                                                                            |
+| Category              | Added                                                                                                                                                                                  |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, Lit Review Outline, LiterView, LitSynth, Paper Radar, Papers, ResearchPal, SixSentences, TongXue MedResearch, Vellum |
+| Research agents       | AgentFEM MCP, arXiv MCP Server, AutoResearch, CatalystScience, Firecrawl Alexandria Research Index, Jacobian, Lune Research, MedResearch AI, OpenDraft, Researchzy, TheoremOS          |
+| Reading & Q&A         | Bifolo, Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                                                               |
+| Citation & references | Citation Format Checker, CitationLX, Citely, LitSource, VerifyCites                                                                                                                    |
+| Citation networks     | Paper Lineage                                                                                                                                                                          |
+| Writing & editing     | Alfred Scholar, Bibby, Multilo, Oleafly, Overleaf MCP, Paper Review, ScholarCopilot, ScholarSpec, Scientific Figure                                                                    |
+| AI humanizers         | EndSchool, humanize-mba-text-skill, HumanPen                                                                                                                                           |
+| Publishing            | Amplify by ResearchBunny, JournalCompass                                                                                                                                               |
+| Data analysis         | DataLumio, graph2table                                                                                                                                                                 |
+| Transcription         | Doc2X, Spirelight Transcription                                                                                                                                                        |
+| Open data & APIs      | Scigantic                                                                                                                                                                              |
+| Notes & knowledge     | Nodus, remio, ThoughtDAG                                                                                                                                                               |
+| Resources & trackers  | AI Science Tracker                                                                                                                                                                     |
 
 Removed since the May refresh: ResearchBuddy in June, and CAJAL and iSomor in December after their links began returning 404.
 
