@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-134-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-135-2ea44f.svg)](#contents)
 
 </div>
 
@@ -208,6 +208,7 @@ Choose where to publish and share finished work.
 
 Tools for analyzing research data with AI assistance.
 
+- [DataLumio](https://datalumio.co/) - No-code AI analysis of survey, interview and spreadsheet data with statistics, themes and reports.
 - [graph2table](https://graph2table.com/) - Extracts the data table from a chart image automatically, with a verification overlay and Excel/CSV export.
 - [Hex](https://hex.tech/) - Collaborative agentic notebooks with AI-assisted SQL, Python, and visualization.
 - [Rows](https://rows.com/) - AI-driven spreadsheet that acts as a data analyst for ad-hoc analysis and reporting.
@@ -281,7 +282,7 @@ Added since the May 2026 refresh:
 | Writing & editing     | Alfred Scholar, Bibby, Multilo, Oleafly, Overleaf MCP, Paper Review, ScholarCopilot, ScholarSpec, Scientific Figure                                                           |
 | AI humanizers         | EndSchool, humanize-mba-text-skill, HumanPen                                                                                                                                  |
 | Publishing            | Amplify by ResearchBunny, JournalCompass                                                                                                                                      |
-| Data analysis         | graph2table                                                                                                                                                                   |
+| Data analysis         | DataLumio, graph2table                                                                                                                                                        |
 | Transcription         | Doc2X, Spirelight Transcription                                                                                                                                               |
 | Open data & APIs      | Scigantic                                                                                                                                                                     |
 | Notes & knowledge     | Nodus, remio, ThoughtDAG                                                                                                                                                      |
