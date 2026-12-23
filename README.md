@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-126-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-127-2ea44f.svg)](#contents)
 
 </div>
 
@@ -67,6 +67,7 @@ Search engines, databases, and feeds for finding relevant work.
 - [Research Rabbit](https://app.researchrabbit.ai/) - Citation-graph paper discovery with personalized email alerts.
 - [Scite](https://scite.ai/) - Smart Citations classifying 1.5B+ citations as supporting, contrasting, or mentioning.
 - [Semantic Scholar](https://www.semanticscholar.org/) - Free AI-powered academic search with TLDR summaries, citation context, libraries, and recommendation feeds.
+- [SixSentences](https://github.com/SomnaiseResearch/sixsentences) - Open-source, self-hostable research workspace with boolean scholarly search, screening, data analysis, and manuscript writing; alpha release.
 - [Suppr](https://suppr.wilddata.cn/) - Chinese-language AI literature workspace with PubMed search, paper translation, deep-research summaries, and a Zotero plugin.
 - [Undermind](https://undermind.ai/) - Iterative deep-search agent that finds relevant papers across millions of sources.
 - [Vellum](https://vellum.samuelzhu.xyz) - CS and AI literature screening with verbatim excerpts and 60 free scientometric field guides.
@@ -265,7 +266,7 @@ Added since the May 2026 refresh:
 
 | Category              | Added                                                                                                                                           |
 | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, LiterView, Paper Radar, Papers, Vellum                                        |
+| Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, LiterView, Paper Radar, Papers, SixSentences, Vellum                          |
 | Research agents       | arXiv MCP Server, AutoResearch, CatalystScience, Firecrawl Alexandria Research Index, Jacobian, Lune Research, OpenDraft, Researchzy, TheoremOS |
 | Reading & Q&A         | Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                                |
 | Citation & references | Citation Format Checker, Citely, LitSource, VerifyCites                                                                                         |
