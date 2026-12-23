@@ -27,6 +27,8 @@ A curated list of AI-powered tools for academic and scientific research — refr
 - [Citation & Reference Management](#citation--reference-management)
 - [Citation Networks & Visualization](#citation-networks--visualization)
 - [Writing & Editing](#writing--editing)
+- [AI Humanizers](#ai-humanizers)
+- [Publishing & Dissemination](#publishing--dissemination)
 - [Data Analysis & Notebooks](#data-analysis--notebooks)
 - [Transcription & Multimodal](#transcription--multimodal)
 - [Open Datasets & APIs](#open-datasets--apis)
@@ -75,7 +77,8 @@ Autonomous and semi-autonomous agents that plan, search, and synthesize.
 - [Edison Kosmos](https://www.edisonscientific.com/) - Multi-agent platform (ex-FutureHouse) running parallel research tasks across literature and datasets.
 - [Iris.ai](https://iris.ai/) - Enterprise agentic RAG platform for ingesting and analyzing scientific documents.
 - [Jacobian](https://github.com/morluto/jacobian) - MCP server and Python library for exact mathematical computation and conjecture testing.
-- [Lune](https://luneresearch.com) - MCP server giving agents grounded knowledge and tools for scientific workflows, sourced from research papers.
+- [Lune Research](https://luneresearch.com) - MCP server grounding agents in full-text peer-reviewed papers, with two-way citation trails and verbatim claim verification.
+- [OpenDraft](https://github.com/federicodeponte/opendraft) - Open-source engine where AI agents research a topic and draft a cited paper from real academic sources.
 - [PaperQA2](https://github.com/Future-House/paper-qa) - Open-source RAG agent for high-accuracy Q&A over scientific PDFs with grounded citations.
 - [Stanford STORM](https://github.com/stanford-oval/storm) - LLM knowledge-curation system that researches a topic and writes a Wikipedia-style report with citations.
 
@@ -93,10 +96,13 @@ Chat with PDFs, summarize, and explain dense passages.
 - [Explainpaper](https://www.explainpaper.com/) - Highlight passages of a paper to get plain-language AI explanations.
 - [Genei](https://www.genei.io/) - AI summarization of PDFs and webpages with built-in citation management.
 - [Humata](https://humata.ai/) - Document Q&A across uploaded PDFs with traceable inline citations.
+- [iSomor](https://tryisomor.com/en/use-cases/research-paper-translation) - Translates text-based PDF papers with layout preserved, side-by-side reading, and bilingual PDF export.
 - [Logically](https://logically.app/) - AI research assistant combining reference manager, document Q&A, and citation-backed writing (formerly Afforai).
+- [Nujan](https://nujan.app/) - Dual-pane paper reader that explains methodology and formulas, with AI chat across papers side by side.
 - [OpenRead](https://www.openread.academy/home) - Reading platform with paper Q&A, related-paper graphs, and annotations.
 - [Scholarcy](https://www.scholarcy.com/) - Article summarizer that extracts key findings, references, and figures into structured cards.
 - [SciSummary](https://scisummary.com/) - Section-by-section AI summaries with figure interpretation and bulk processing.
+- [TextFold](https://github.com/chenxiachan/textfold) - Open-source reader that folds papers and web pages into five levels, from AI overview to original text.
 
 <a id="citation--reference-management"></a>
 
@@ -139,9 +145,27 @@ Drafting, language polishing, and formatting for academic writing.
 - [Oleafly](https://oleafly.com) - Open-source desktop LaTeX, Typst and Markdown editor for papers and theses, with an optional bring-your-own-model AI assistant.
 - [PaperClaw](https://marketplace.visualstudio.com/items?itemName=agnuxo1.paperclaw) - VS Code extension that drafts IMRaD manuscripts locally via Ollama with Semantic Scholar–cross-referenced citations and LaTeX export.
 - [Prism](https://openai.com/prism/) - Free AI-native LaTeX workspace for scientific writing, collaboration, literature search, and citation support.
+- [ScholarCopilot](https://github.com/TIGER-AI-Lab/ScholarCopilot) - Generates academic prose and retrieves citations through a jointly trained language model.
+- [ScholarSpec](https://scholarspec.com/) - Formats Word manuscripts and theses to journal and university guidelines.
 - [SciSpace](https://scispace.com/) - AI research assistant for literature review, paper formatting, and writing (formerly Typeset).
 - [Wordvice AI](https://wordvice.ai/) - Grammar, proofread, paraphrase, and summarize tools tuned for academic writing.
 - [Writefull](https://writefull.com/) - Academic writing and editing assistant with Word and Overleaf plugins.
+
+<a id="ai-humanizers"></a>
+
+## AI Humanizers
+
+Rewrite AI-assisted drafts toward natural academic style.
+
+- [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
+
+<a id="publishing--dissemination"></a>
+
+## Publishing & Dissemination
+
+Choose where to publish and share finished work.
+
+- [Amplify by ResearchBunny](https://www.researchamplify.com/) - Turns a paper's PDF into a video abstract, audio brief, and infographic, with an embeddable Q&A widget.
 
 <a id="data-analysis--notebooks"></a>
 
@@ -149,6 +173,7 @@ Drafting, language polishing, and formatting for academic writing.
 
 Tools for analyzing research data with AI assistance.
 
+- [graph2table](https://graph2table.com/) - Extracts the data table from a chart image automatically, with a verification overlay and Excel/CSV export.
 - [Hex](https://hex.tech/) - Collaborative agentic notebooks with AI-assisted SQL, Python, and visualization.
 - [Rows](https://rows.com/) - AI-driven spreadsheet that acts as a data analyst for ad-hoc analysis and reporting.
 
