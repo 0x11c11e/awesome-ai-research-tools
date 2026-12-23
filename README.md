@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-127-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-128-2ea44f.svg)](#contents)
 
 </div>
 
@@ -269,7 +269,7 @@ Added since the May 2026 refresh:
 | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
 | Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, LiterView, Paper Radar, Papers, SixSentences, Vellum                          |
 | Research agents       | arXiv MCP Server, AutoResearch, CatalystScience, Firecrawl Alexandria Research Index, Jacobian, Lune Research, OpenDraft, Researchzy, TheoremOS |
-| Reading & Q&A         | Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                                |
+| Reading & Q&A         | Bifolo, Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                        |
 | Citation & references | Citation Format Checker, Citely, LitSource, VerifyCites                                                                                         |
 | Citation networks     | Paper Lineage                                                                                                                                   |
 | Writing & editing     | Alfred Scholar, Bibby, Multilo, Oleafly, Overleaf MCP, Paper Review, ScholarCopilot, ScholarSpec, Scientific Figure                             |
