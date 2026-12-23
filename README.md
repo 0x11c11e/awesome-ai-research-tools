@@ -163,6 +163,7 @@ Drafting, language polishing, and formatting for academic writing.
 - [Jenni AI](https://jenni.ai/) - Academic writing assistant with autocomplete grounded in your imported papers and built-in citation generation.
 - [Kvire](https://www.kvire.com/) - AI peer-reviewer for academic drafts that flags logical fallacies, hedging, and missing citations with corpus-backed evidence.
 - [Lex](https://lex.page/) - AI-assisted document editor for collaborative writing with grounded suggestions and editing commands.
+- [Multilo](https://www.multilo.com/) - Research workspace for literature discovery, PDF Q&A, source-grounded writing, citation checks, and data analysis.
 - [Oleafly](https://oleafly.com) - Open-source LaTeX, Typst and Markdown editor for papers and theses, with live collaboration and AI agents.
 - [Overleaf MCP](https://github.com/yangzichao/mcp-server-overleaf) - MCP server that lets AI clients read, edit and compile Overleaf manuscripts, stopping on conflicting co-author edits.
 - [Paper Review](https://purplelink.llc/tools/paper-review/) - Pre-submission manuscript review by seven AI reviewers, with CrossRef reference checks and an annotated PDF.
