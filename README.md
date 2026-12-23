@@ -122,6 +122,7 @@ Chat with PDFs, summarize, and explain dense passages.
 - [OpenRead](https://www.openread.academy/home) - Reading platform with paper Q&A, related-paper graphs, and annotations.
 - [OpiCalc Research](https://www.opicalc.com/research) - Biomedical research workspace with AI-assisted PDF chat and study-planning calculators.
 - [PaperFlow](https://paperflow.one/) - Translates text-based research PDFs into reading views and reusable notes with Markdown export.
+- [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai) - Mobile app converting PDFs and research papers into AI audio podcasts, structured notes, and visual digests.
 - [Scholarcy](https://www.scholarcy.com/) - Article summarizer that extracts key findings, references, and figures into structured cards.
 - [SciSummary](https://scisummary.com/) - Section-by-section AI summaries with figure interpretation and bulk processing.
 - [SummarizePaper](https://www.summarizepaper.com/) - Summaries and paper Q&A for arXiv, bioRxiv and medRxiv preprints, with daily alerts and a bibliography checker.
