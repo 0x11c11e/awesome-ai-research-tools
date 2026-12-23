@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-131-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-132-2ea44f.svg)](#contents)
 
 </div>
 
@@ -132,6 +132,7 @@ Collect, organize, and format references.
 
 - [ChatAcademia](https://www.chatacademia.com/) - Multi-database academic search agent across arXiv, PubMed, and Scholar with citation tools.
 - [Citation Format Checker](https://citationformatchecker.com) - Checks reference lists against APA 7, MLA 9, and Chicago 17, explaining each error and suggesting corrections.
+- [CitationLX](https://citationlx.online) - Repairs dataset and software citations against DataCite and Crossref records; free, in-browser, with BibTeX and RIS export.
 - [Citely](https://citely.ai/) - AI citation checker and academic source finder for verifying references and claims.
 - [CiteMe](https://citeme.app/) - AI citation generator searching 8+ databases (OpenAlex, PubMed, Semantic Scholar) in 40+ styles, with Word/Docs add-ins.
 - [LitSource](https://litsource.net/) - Finds candidate papers for biomedical claims and checks reference lists against PubMed, Crossref and OpenAlex records.
@@ -273,7 +274,7 @@ Added since the May 2026 refresh:
 | Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, Lit Review Outline, LiterView, Paper Radar, Papers, SixSentences, Vellum                    |
 | Research agents       | AgentFEM MCP, arXiv MCP Server, AutoResearch, CatalystScience, Firecrawl Alexandria Research Index, Jacobian, Lune Research, OpenDraft, Researchzy, TheoremOS |
 | Reading & Q&A         | Bifolo, Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                                      |
-| Citation & references | Citation Format Checker, Citely, LitSource, VerifyCites                                                                                                       |
+| Citation & references | Citation Format Checker, CitationLX, Citely, LitSource, VerifyCites                                                                                           |
 | Citation networks     | Paper Lineage                                                                                                                                                 |
 | Writing & editing     | Alfred Scholar, Bibby, Multilo, Oleafly, Overleaf MCP, Paper Review, ScholarCopilot, ScholarSpec, Scientific Figure                                           |
 | AI humanizers         | EndSchool, humanize-mba-text-skill, HumanPen                                                                                                                  |
