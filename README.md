@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-76-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-127-2ea44f.svg)](#contents)
 
 </div>
 
@@ -34,7 +34,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 - [Open Datasets & APIs](#open-datasets--apis)
 - [Notes & Knowledge Management](#notes--knowledge-management)
 - [Resources & Trackers](#resources--trackers)
-- [Recently Added (May 2026)](#recently-added-may-2026)
+- [Recently Added (December 2026)](#recently-added-december-2026)
 
 ---
 
@@ -54,6 +54,7 @@ Search engines, databases, and feeds for finding relevant work.
 - [Dimensions](https://www.dimensions.ai/) - Scholarly research analytics database covering 164M+ publications.
 - [Elicit](https://elicit.com/) - AI research assistant that automates literature review, summarization, and data extraction.
 - [Hugging Face Papers](https://huggingface.co/papers/trending) - Daily trending machine-learning papers with linked code and discussion (replaces Papers With Code).
+- [HypePaper](https://hypepaper.app/) - Per-benchmark SOTA tracker with source papers, analyses of new arXiv papers, and code status; freemium.
 - [Keenious](https://keenious.com/) - Suggests relevant papers from the document you are writing in Word or Docs.
 - [LiterView](https://www.literview.com/) - Feed of new journal articles by social-science subfield, with a library for saved PDFs, highlights, and notes.
 - [Paper Digest](https://www.paperdigest.org/) - Generates literature reviews, paper summaries, and daily research digests with per-sentence citations.
@@ -66,8 +67,10 @@ Search engines, databases, and feeds for finding relevant work.
 - [Research Rabbit](https://app.researchrabbit.ai/) - Citation-graph paper discovery with personalized email alerts.
 - [Scite](https://scite.ai/) - Smart Citations classifying 1.5B+ citations as supporting, contrasting, or mentioning.
 - [Semantic Scholar](https://www.semanticscholar.org/) - Free AI-powered academic search with TLDR summaries, citation context, libraries, and recommendation feeds.
+- [SixSentences](https://github.com/SomnaiseResearch/sixsentences) - Open-source, self-hostable research workspace with boolean scholarly search, screening, data analysis, and manuscript writing; alpha release.
 - [Suppr](https://suppr.wilddata.cn/) - Chinese-language AI literature workspace with PubMed search, paper translation, deep-research summaries, and a Zotero plugin.
 - [Undermind](https://undermind.ai/) - Iterative deep-search agent that finds relevant papers across millions of sources.
+- [Vellum](https://vellum.samuelzhu.xyz) - CS and AI literature screening with verbatim excerpts and 60 free scientometric field guides.
 
 <a id="research-agents"></a>
 
@@ -111,11 +114,13 @@ Chat with PDFs, summarize, and explain dense passages.
 - [Omphalis](https://omphalis.ai) - Reading workspace that explains passages beside the source, with shared margins for labs and Zotero/BibTeX export.
 - [Onhand](https://useonhand.com/) - Open-source browser extension that answers questions about a paper or webpage by highlighting the supporting passages.
 - [OpenRead](https://www.openread.academy/home) - Reading platform with paper Q&A, related-paper graphs, and annotations.
+- [OpiCalc Research](https://www.opicalc.com/research) - Biomedical research workspace with AI-assisted PDF chat and study-planning calculators.
 - [PaperFlow](https://paperflow.one/) - Translates text-based research PDFs into reading views and reusable notes with Markdown export.
 - [Scholarcy](https://www.scholarcy.com/) - Article summarizer that extracts key findings, references, and figures into structured cards.
 - [SciSummary](https://scisummary.com/) - Section-by-section AI summaries with figure interpretation and bulk processing.
 - [SummarizePaper](https://www.summarizepaper.com/) - Summaries and paper Q&A for arXiv, bioRxiv and medRxiv preprints, with daily alerts and a bibliography checker.
 - [TextFold](https://github.com/chenxiachan/textfold) - Open-source reader that folds papers and web pages into five levels, from AI overview to original text.
+- [TwinRead](https://twinread.cloud/en/pubmed-reading) - Browser extension for bilingual reading on PubMed and PMC, with full-text lookup and RIS citation export.
 
 <a id="citation--reference-management"></a>
 
@@ -124,6 +129,7 @@ Chat with PDFs, summarize, and explain dense passages.
 Collect, organize, and format references.
 
 - [ChatAcademia](https://www.chatacademia.com/) - Multi-database academic search agent across arXiv, PubMed, and Scholar with citation tools.
+- [Citation Format Checker](https://citationformatchecker.com) - Checks reference lists against APA 7, MLA 9, and Chicago 17, explaining each error and suggesting corrections.
 - [Citely](https://citely.ai/) - AI citation checker and academic source finder for verifying references and claims.
 - [CiteMe](https://citeme.app/) - AI citation generator searching 8+ databases (OpenAlex, PubMed, Semantic Scholar) in 40+ styles, with Word/Docs add-ins.
 - [LitSource](https://litsource.net/) - Finds candidate papers for biomedical claims and checks reference lists against PubMed, Crossref and OpenAlex records.
@@ -154,10 +160,12 @@ Citation graphs, topic maps, and clustering.
 
 Drafting, language polishing, and formatting for academic writing.
 
+- [Alfred Scholar](https://www.alfredscholar.com/) - Research workspace for paper Q&A with page-level quotes, literature matrices, and LaTeX writing with checked references.
 - [Bibby](https://trybibby.com/) - Online LaTeX editor with an AI agent that finds papers, checks citations against sources and reviews drafts.
 - [Jenni AI](https://jenni.ai/) - Academic writing assistant with autocomplete grounded in your imported papers and built-in citation generation.
 - [Kvire](https://www.kvire.com/) - AI peer-reviewer for academic drafts that flags logical fallacies, hedging, and missing citations with corpus-backed evidence.
 - [Lex](https://lex.page/) - AI-assisted document editor for collaborative writing with grounded suggestions and editing commands.
+- [Multilo](https://www.multilo.com/) - Research workspace for literature discovery, PDF Q&A, source-grounded writing, citation checks, and data analysis.
 - [Oleafly](https://oleafly.com) - Open-source LaTeX, Typst and Markdown editor for papers and theses, with live collaboration and AI agents.
 - [Overleaf MCP](https://github.com/yangzichao/mcp-server-overleaf) - MCP server that lets AI clients read, edit and compile Overleaf manuscripts, stopping on conflicting co-author edits.
 - [Paper Review](https://purplelink.llc/tools/paper-review/) - Pre-submission manuscript review by seven AI reviewers, with CrossRef reference checks and an annotated PDF.
@@ -176,6 +184,7 @@ Drafting, language polishing, and formatting for academic writing.
 
 Rewrite AI-assisted drafts toward natural academic style.
 
+- [EndSchool](https://endschool.today) - Web humanizer that rewrites AI-generated text and checks each result against Pangram and GPTZero before showing it.
 - [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
 - [HumanPen](https://humanpen.net) - Document-level humanizer for DOCX and PPTX that rewrites AI-flagged passages while keeping citations, formulas and layout.
 
@@ -250,24 +259,29 @@ Curated guides and trackers cataloguing AI tools and methodologies for research.
 
 ---
 
-<a id="recently-added-may-2026"></a>
+<a id="recently-added-december-2026"></a>
 
-## Recently Added (May 2026)
+## Recently Added (December 2026)
 
-The most notable additions in this refresh:
+Added since the May 2026 refresh:
 
-| Category              | Highlights                                                                             |
-| --------------------- | -------------------------------------------------------------------------------------- |
-| Discovery             | Paperguide, Paper Digest, Perplexity, R Discovery, Semantic Scholar                    |
-| Research agents       | Stanford STORM, PaperQA2, Edison Kosmos, Undermind, Ai2 Asta, BGPT, arXiv MCP Server   |
-| Reading & Q&A         | Anara, Humata, Logically (ex-Afforai), Scholarcy, SciSummary, Adobe Acrobat AI         |
-| Citation & references | CiteMe, Sourcely, ChatAcademia                                                         |
-| Open data & APIs      | OpenAlex, Semantic Scholar API, CORE, Lens.org                                         |
-| Writing & critique    | Jenni AI, Kvire (AI peer-review), Lex, PaperClaw (VS Code), Prism                      |
-| Notes & knowledge     | NotebookLM, Onyx (ex-Danswer), Reflect, Notion AI, remio                               |
-| Resources & trackers  | Ithaka S+R GenAI Tracker, MIDAS Guide, Systematic Review Toolbox                       |
+| Category              | Added                                                                                                                                           |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, LiterView, Paper Radar, Papers, SixSentences, Vellum                          |
+| Research agents       | arXiv MCP Server, AutoResearch, CatalystScience, Firecrawl Alexandria Research Index, Jacobian, Lune Research, OpenDraft, Researchzy, TheoremOS |
+| Reading & Q&A         | Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                                |
+| Citation & references | Citation Format Checker, Citely, LitSource, VerifyCites                                                                                         |
+| Citation networks     | Paper Lineage                                                                                                                                   |
+| Writing & editing     | Alfred Scholar, Bibby, Multilo, Oleafly, Overleaf MCP, Paper Review, ScholarCopilot, ScholarSpec, Scientific Figure                             |
+| AI humanizers         | EndSchool, humanize-mba-text-skill, HumanPen                                                                                                    |
+| Publishing            | Amplify by ResearchBunny, JournalCompass                                                                                                        |
+| Data analysis         | graph2table                                                                                                                                     |
+| Transcription         | Spirelight Transcription                                                                                                                        |
+| Open data & APIs      | Scigantic                                                                                                                                       |
+| Notes & knowledge     | Nodus, remio, ThoughtDAG                                                                                                                        |
+| Resources & trackers  | AI Science Tracker                                                                                                                              |
 
-Removed in this refresh: tools that went offline (AnySummary, ProDream, Synthesis.ai, Lateral, Phind) or pivoted away from research use cases (Bearly, Textero, DataSeer industrial). CoralAI was unreachable at audit time but may be transient — open an issue if you have current information. Several URLs were updated to current homes (Elicit, Research Rabbit, Inciteful, SciSpace, Hugging Face Papers, Onyx).
+Removed since the May refresh: ResearchBuddy in June, and CAJAL and iSomor in December after their links began returning 404.
 
 ---
 
