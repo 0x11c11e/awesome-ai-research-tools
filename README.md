@@ -27,6 +27,8 @@ A curated list of AI-powered tools for academic and scientific research — refr
 - [Citation & Reference Management](#citation--reference-management)
 - [Citation Networks & Visualization](#citation-networks--visualization)
 - [Writing & Editing](#writing--editing)
+- [AI Humanizers](#ai-humanizers)
+- [Publishing & Dissemination](#publishing--dissemination)
 - [Data Analysis & Notebooks](#data-analysis--notebooks)
 - [Transcription & Multimodal](#transcription--multimodal)
 - [Open Datasets & APIs](#open-datasets--apis)
@@ -46,6 +48,7 @@ Search engines, databases, and feeds for finding relevant work.
 - [Ai2 Asta](https://asta.allen.ai) - Allen AI's agentic ecosystem for scholarly Q&A and evidence-grounded literature synthesis.
 - [AI-Powered-Literature-Review-Skills](https://github.com/stephenlzc/AI-Powered-Literature-Review-Skills) - Agent skill running an 8-phase literature review with browser-automated database search, deduplication, and GB/T 7714-2015 citations.
 - [ALMa](https://github.com/costantinoai/alma-library-manager) - Self-hosted paper discovery engine that recommends related work, tracks author feeds, and learns from your saves.
+- [arXiv TLDR](https://arxivtldr.org/) - Summaries of new arXiv papers with key contributions, a weekly digest, and a browser extension.
 - [ASReview](https://asreview.nl/) - Open-source AI-assisted screening for systematic reviews.
 - [Consensus](https://consensus.app/) - Search engine that extracts consensus answers directly from research papers.
 - [Dimensions](https://www.dimensions.ai/) - Scholarly research analytics database covering 164M+ publications.
@@ -97,9 +100,11 @@ Chat with PDFs, summarize, and explain dense passages.
 - [iSomor](https://tryisomor.com/en/use-cases/research-paper-translation) - Translates text-based PDF papers with layout preserved, side-by-side reading, and bilingual PDF export.
 - [Logically](https://logically.app/) - AI research assistant combining reference manager, document Q&A, and citation-backed writing (formerly Afforai).
 - [Nujan](https://nujan.app/) - Dual-pane paper reader that explains methodology and formulas, with AI chat across papers side by side.
+- [Onhand](https://useonhand.com/) - Open-source browser extension that answers questions about a paper or webpage by highlighting the supporting passages.
 - [OpenRead](https://www.openread.academy/home) - Reading platform with paper Q&A, related-paper graphs, and annotations.
 - [Scholarcy](https://www.scholarcy.com/) - Article summarizer that extracts key findings, references, and figures into structured cards.
 - [SciSummary](https://scisummary.com/) - Section-by-section AI summaries with figure interpretation and bulk processing.
+- [TextFold](https://github.com/chenxiachan/textfold) - Open-source reader that folds papers and web pages into five levels, from AI overview to original text.
 
 <a id="citation--reference-management"></a>
 
@@ -110,6 +115,7 @@ Collect, organize, and format references.
 - [ChatAcademia](https://www.chatacademia.com/) - Multi-database academic search agent across arXiv, PubMed, and Scholar with citation tools.
 - [Citely](https://citely.ai/) - AI citation checker and academic source finder for verifying references and claims.
 - [CiteMe](https://citeme.app/) - AI citation generator searching 8+ databases (OpenAlex, PubMed, Semantic Scholar) in 40+ styles, with Word/Docs add-ins.
+- [LitSource](https://litsource.net/) - Finds candidate papers for biomedical claims and checks reference lists against PubMed, Crossref and OpenAlex records.
 - [Paperpile](https://paperpile.com/) - Reference manager with native Google Docs and Word integration.
 - [Sourcely](https://sourcely.net/) - Paste text and find supporting academic sources, exporting in APA/MLA/Chicago/IEEE.
 - [Zotero](https://www.zotero.org/) - Open-source reference manager with web, desktop, and mobile clients.
@@ -136,17 +142,35 @@ Citation graphs, topic maps, and clustering.
 Drafting, language polishing, and formatting for academic writing.
 
 - [CAJAL](https://github.com/Agnuxo1/CAJAL) - Local fine-tuned LLM (Qwen-based) for drafting IMRaD manuscripts offline, with arXiv/CrossRef citation validation.
-- [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
-- [HumanPen](https://humanpen.net) - Document-level AI humanizer for academic writing and reports with citation-aware rewriting.
 - [Jenni AI](https://jenni.ai/) - Academic writing assistant with autocomplete grounded in your imported papers and built-in citation generation.
 - [Kvire](https://www.kvire.com/) - AI peer-reviewer for academic drafts that flags logical fallacies, hedging, and missing citations with corpus-backed evidence.
 - [Lex](https://lex.page/) - AI-assisted document editor for collaborative writing with grounded suggestions and editing commands.
+- [Oleafly](https://oleafly.com) - Open-source LaTeX, Typst and Markdown editor for papers and theses, with live collaboration and AI agents.
+- [Paper Review](https://purplelink.llc/tools/paper-review/) - Pre-submission manuscript review by seven AI reviewers, with CrossRef reference checks and an annotated PDF.
 - [PaperClaw](https://marketplace.visualstudio.com/items?itemName=agnuxo1.paperclaw) - VS Code extension that drafts IMRaD manuscripts locally via Ollama with Semantic Scholar–cross-referenced citations and LaTeX export.
 - [Prism](https://openai.com/prism/) - Free AI-native LaTeX workspace for scientific writing, collaboration, literature search, and citation support.
 - [ScholarCopilot](https://github.com/TIGER-AI-Lab/ScholarCopilot) - Generates academic prose and retrieves citations through a jointly trained language model.
+- [ScholarSpec](https://scholarspec.com/) - Formats Word manuscripts and theses to journal and university guidelines.
 - [SciSpace](https://scispace.com/) - AI research assistant for literature review, paper formatting, and writing (formerly Typeset).
 - [Wordvice AI](https://wordvice.ai/) - Grammar, proofread, paraphrase, and summarize tools tuned for academic writing.
 - [Writefull](https://writefull.com/) - Academic writing and editing assistant with Word and Overleaf plugins.
+
+<a id="ai-humanizers"></a>
+
+## AI Humanizers
+
+Rewrite AI-assisted drafts toward natural academic style.
+
+- [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
+- [HumanPen](https://humanpen.net) - Document-level humanizer for DOCX and PPTX that rewrites AI-flagged passages while keeping citations, formulas and layout.
+
+<a id="publishing--dissemination"></a>
+
+## Publishing & Dissemination
+
+Choose where to publish and share finished work.
+
+- [Amplify by ResearchBunny](https://www.researchamplify.com/) - Turns a paper's PDF into a video abstract, audio brief, and infographic, with an embeddable Q&A widget.
 
 <a id="data-analysis--notebooks"></a>
 
