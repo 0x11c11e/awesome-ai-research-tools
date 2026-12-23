@@ -124,6 +124,7 @@ Chat with PDFs, summarize, and explain dense passages.
 Collect, organize, and format references.
 
 - [ChatAcademia](https://www.chatacademia.com/) - Multi-database academic search agent across arXiv, PubMed, and Scholar with citation tools.
+- [Citation Format Checker](https://citationformatchecker.com) - Checks reference lists against APA 7, MLA 9, and Chicago 17, explaining each error and suggesting corrections.
 - [Citely](https://citely.ai/) - AI citation checker and academic source finder for verifying references and claims.
 - [CiteMe](https://citeme.app/) - AI citation generator searching 8+ databases (OpenAlex, PubMed, Semantic Scholar) in 40+ styles, with Word/Docs add-ins.
 - [LitSource](https://litsource.net/) - Finds candidate papers for biomedical claims and checks reference lists against PubMed, Crossref and OpenAlex records.
