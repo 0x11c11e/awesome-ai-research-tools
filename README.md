@@ -162,6 +162,7 @@ Drafting, language polishing, and formatting for academic writing.
 Rewrite AI-assisted drafts toward natural academic style.
 
 - [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
+- [HumanPen](https://humanpen.net) - Document-level humanizer for DOCX and PPTX that rewrites AI-flagged passages while keeping citations, formulas and layout.
 
 <a id="publishing--dissemination"></a>
 
