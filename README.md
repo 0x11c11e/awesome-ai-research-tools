@@ -97,7 +97,6 @@ Chat with PDFs, summarize, and explain dense passages.
 - [Explainpaper](https://www.explainpaper.com/) - Highlight passages of a paper to get plain-language AI explanations.
 - [Genei](https://www.genei.io/) - AI summarization of PDFs and webpages with built-in citation management.
 - [Humata](https://humata.ai/) - Document Q&A across uploaded PDFs with traceable inline citations.
-- [iSomor](https://tryisomor.com/en/use-cases/research-paper-translation) - Translates text-based PDF papers with layout preserved, side-by-side reading, and bilingual PDF export.
 - [Logically](https://logically.app/) - AI research assistant combining reference manager, document Q&A, and citation-backed writing (formerly Afforai).
 - [Nujan](https://nujan.app/) - Dual-pane paper reader that explains methodology and formulas, with AI chat across papers side by side.
 - [Onhand](https://useonhand.com/) - Open-source browser extension that answers questions about a paper or webpage by highlighting the supporting passages.
@@ -142,7 +141,6 @@ Citation graphs, topic maps, and clustering.
 
 Drafting, language polishing, and formatting for academic writing.
 
-- [CAJAL](https://github.com/Agnuxo1/CAJAL) - Local fine-tuned LLM (Qwen-based) for drafting IMRaD manuscripts offline, with arXiv/CrossRef citation validation.
 - [Jenni AI](https://jenni.ai/) - Academic writing assistant with autocomplete grounded in your imported papers and built-in citation generation.
 - [Kvire](https://www.kvire.com/) - AI peer-reviewer for academic drafts that flags logical fallacies, hedging, and missing citations with corpus-backed evidence.
 - [Lex](https://lex.page/) - AI-assisted document editor for collaborative writing with grounded suggestions and editing commands.
@@ -245,7 +243,7 @@ The most notable additions in this refresh:
 | Reading & Q&A         | Anara, Humata, Logically (ex-Afforai), Scholarcy, SciSummary, Adobe Acrobat AI         |
 | Citation & references | CiteMe, Sourcely, ChatAcademia                                                         |
 | Open data & APIs      | OpenAlex, Semantic Scholar API, CORE, Lens.org                                         |
-| Writing & critique    | CAJAL (local IMRaD), Jenni AI, Kvire (AI peer-review), Lex, PaperClaw (VS Code), Prism |
+| Writing & critique    | Jenni AI, Kvire (AI peer-review), Lex, PaperClaw (VS Code), Prism                      |
 | Notes & knowledge     | NotebookLM, Onyx (ex-Danswer), Reflect, Notion AI, Remio                               |
 | Resources & trackers  | Ithaka S+R GenAI Tracker, MIDAS Guide, Systematic Review Toolbox                       |
 
