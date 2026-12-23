@@ -115,6 +115,7 @@ Chat with PDFs, summarize, and explain dense passages.
 - [SciSummary](https://scisummary.com/) - Section-by-section AI summaries with figure interpretation and bulk processing.
 - [SummarizePaper](https://www.summarizepaper.com/) - Summaries and paper Q&A for arXiv, bioRxiv and medRxiv preprints, with daily alerts and a bibliography checker.
 - [TextFold](https://github.com/chenxiachan/textfold) - Open-source reader that folds papers and web pages into five levels, from AI overview to original text.
+- [TwinRead](https://twinread.cloud/en/pubmed-reading) - Browser extension for bilingual reading on PubMed and PMC, with full-text lookup and RIS citation export.
 
 <a id="citation--reference-management"></a>
 
