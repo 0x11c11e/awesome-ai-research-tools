@@ -176,6 +176,7 @@ Drafting, language polishing, and formatting for academic writing.
 
 Rewrite AI-assisted drafts toward natural academic style.
 
+- [EndSchool](https://endschool.today) - Web humanizer that rewrites AI-generated text and checks each result against Pangram and GPTZero before showing it.
 - [humanize-mba-text-skill](https://github.com/stephenlzc/humanize-mba-text-skill) - Agent skill that detects and rewrites AI writing patterns in Chinese academic theses.
 - [HumanPen](https://humanpen.net) - Document-level humanizer for DOCX and PPTX that rewrites AI-flagged passages while keeping citations, formulas and layout.
 
