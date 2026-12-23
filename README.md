@@ -50,7 +50,6 @@ Search engines, databases, and feeds for finding relevant work.
 - [ALMa](https://github.com/costantinoai/alma-library-manager) - Self-hosted paper discovery engine that recommends related work, tracks author feeds, and learns from your saves.
 - [arXiv TLDR](https://arxivtldr.org/) - Summaries of new arXiv papers with key contributions, a weekly digest, and a browser extension.
 - [ASReview](https://asreview.nl/) - Open-source AI-assisted screening for systematic reviews.
-- [CatalystScience](https://catalystai.bio/science.html?utm_source=github&utm_medium=community&utm_campaign=sci_2612) - Desktop assistant for literature, public data and analysis.
 - [Consensus](https://consensus.app/) - Search engine that extracts consensus answers directly from research papers.
 - [Dimensions](https://www.dimensions.ai/) - Scholarly research analytics database covering 164M+ publications.
 - [Elicit](https://elicit.com/) - AI research assistant that automates literature review, summarization, and data extraction.
@@ -79,6 +78,7 @@ Autonomous and semi-autonomous agents that plan, search, and synthesize.
 - [arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) - MCP server giving LLM clients arXiv search, paper download/read, and Semantic Scholar citation lookups.
 - [AutoResearch](https://autoresearch.me/en/) - Takes a research question through literature search, code, experiments and a paper draft; private beta by application.
 - [BGPT](https://bgpt.pro/) - REST/Python and MCP scientific-paper search returning structured full-text evidence: methods, limitations, conflicts of interest, and quality scores.
+- [CatalystScience](https://catalystai.bio/science.html) - Desktop research assistant for life sciences: sourced literature reviews, public database lookups and local Python data analysis.
 - [Edison Kosmos](https://www.edisonscientific.com/) - Multi-agent platform (ex-FutureHouse) running parallel research tasks across literature and datasets.
 - [Firecrawl Alexandria Research Index](https://alexandria.firecrawl.dev/providers/firecrawl-research-index) - API and MCP tools that search PubMed, bioRxiv, medRxiv, and arXiv, read full-text passages, and follow citations.
 - [Iris.ai](https://iris.ai/) - Enterprise agentic RAG platform for ingesting and analyzing scientific documents.
