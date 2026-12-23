@@ -68,6 +68,7 @@ Search engines, databases, and feeds for finding relevant work.
 - [Semantic Scholar](https://www.semanticscholar.org/) - Free AI-powered academic search with TLDR summaries, citation context, libraries, and recommendation feeds.
 - [Suppr](https://suppr.wilddata.cn/) - Chinese-language AI literature workspace with PubMed search, paper translation, deep-research summaries, and a Zotero plugin.
 - [Undermind](https://undermind.ai/) - Iterative deep-search agent that finds relevant papers across millions of sources.
+- [Vellum](https://vellum.samuelzhu.xyz) - CS and AI literature screening with verbatim excerpts and 60 free scientometric field guides.
 
 <a id="research-agents"></a>
 
