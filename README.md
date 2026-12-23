@@ -99,6 +99,7 @@ Chat with PDFs, summarize, and explain dense passages.
 - [Adobe Acrobat AI Assistant](https://www.adobe.com/acrobat/online/ai-chat-pdf.html) - In-PDF chat, summaries, and citation tracing inside Acrobat.
 - [Anara](https://anara.com/) - AI workspace for PDFs and lectures with source-linked citations (formerly Unriddle).
 - [AskYourPDF](https://askyourpdf.com/) - Chat with PDFs, with ChatGPT and Zotero integrations.
+- [Bifolo](https://bifolo.com/use-cases/research-paper-translation) - Translates digital and scanned research PDFs while preserving layout, with side-by-side comparison and bilingual PDF export.
 - [ChatPDF](https://www.chatpdf.com/) - Chat with PDFs and other documents, with summary and writing add-ons.
 - [docAnalyzer](https://docanalyzer.ai/) - Multi-PDF question answering with cross-document comparison.
 - [Docr'd](https://getdocrd.com/ask-your-papers) - Research library that rebuilds scanned papers into searchable text and answers questions with page-linked cited passages.
