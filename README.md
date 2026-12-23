@@ -100,6 +100,7 @@ Chat with PDFs, summarize, and explain dense passages.
 - [iSomor](https://tryisomor.com/en/use-cases/research-paper-translation) - Translates text-based PDF papers with layout preserved, side-by-side reading, and bilingual PDF export.
 - [Logically](https://logically.app/) - AI research assistant combining reference manager, document Q&A, and citation-backed writing (formerly Afforai).
 - [Nujan](https://nujan.app/) - Dual-pane paper reader that explains methodology and formulas, with AI chat across papers side by side.
+- [Onhand](https://useonhand.com/) - Open-source browser extension that answers questions about a paper or webpage by highlighting the supporting passages.
 - [OpenRead](https://www.openread.academy/home) - Reading platform with paper Q&A, related-paper graphs, and annotations.
 - [Scholarcy](https://www.scholarcy.com/) - Article summarizer that extracts key findings, references, and figures into structured cards.
 - [SciSummary](https://scisummary.com/) - Section-by-section AI summaries with figure interpretation and bulk processing.
