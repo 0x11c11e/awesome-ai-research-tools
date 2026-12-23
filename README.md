@@ -10,7 +10,7 @@ A curated list of AI-powered tools for academic and scientific research — refr
 [![Last commit](https://img.shields.io/github/last-commit/0x11c11e/awesome-ai-research-tools)](https://github.com/0x11c11e/awesome-ai-research-tools/commits)
 [![Stars](https://img.shields.io/github/stars/0x11c11e/awesome-ai-research-tools?style=social)](https://github.com/0x11c11e/awesome-ai-research-tools)
 [![Link check](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml/badge.svg)](https://github.com/0x11c11e/awesome-ai-research-tools/actions/workflows/link-check.yml)
-[![Tools](https://img.shields.io/badge/tools-137-2ea44f.svg)](#contents)
+[![Tools](https://img.shields.io/badge/tools-138-2ea44f.svg)](#contents)
 
 </div>
 
@@ -236,6 +236,7 @@ Speech-to-text, OCR, and audio/video understanding.
 
 Open scholarly graphs and corpora for builders and meta-researchers.
 
+- [AI Fusion One](https://github.com/aifusionone/aifusionone-mcp) - Hosted MCP server and API aggregating 100+ open research, government, and reference datasets.
 - [CORE](https://core.ac.uk/) - World's largest open-access full-text corpus (449M papers) with search UI, API, and bulk datasets.
 - [OpenAlex](https://openalex.org/) - Free open scholarly index of 313M+ works with a fully open JSON API.
 - [Scigantic](https://scigantic.com/developers) - Free search API and MCP server over 8,000+ public scientific datasets, with schema cards and loading code.
