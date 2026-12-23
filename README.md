@@ -143,6 +143,7 @@ Drafting, language polishing, and formatting for academic writing.
 - [Kvire](https://www.kvire.com/) - AI peer-reviewer for academic drafts that flags logical fallacies, hedging, and missing citations with corpus-backed evidence.
 - [Lex](https://lex.page/) - AI-assisted document editor for collaborative writing with grounded suggestions and editing commands.
 - [Oleafly](https://oleafly.com) - Open-source LaTeX, Typst and Markdown editor for papers and theses, with live collaboration and AI agents.
+- [Paper Review](https://purplelink.llc/tools/paper-review/) - Pre-submission manuscript review by seven AI reviewers, with CrossRef reference checks and an annotated PDF.
 - [PaperClaw](https://marketplace.visualstudio.com/items?itemName=agnuxo1.paperclaw) - VS Code extension that drafts IMRaD manuscripts locally via Ollama with Semantic Scholar–cross-referenced citations and LaTeX export.
 - [Prism](https://openai.com/prism/) - Free AI-native LaTeX workspace for scientific writing, collaboration, literature search, and citation support.
 - [ScholarCopilot](https://github.com/TIGER-AI-Lab/ScholarCopilot) - Generates academic prose and retrieves citations through a jointly trained language model.
