@@ -57,6 +57,7 @@ Search engines, databases, and feeds for finding relevant work.
 - [Keenious](https://keenious.com/) - Suggests relevant papers from the document you are writing in Word or Docs.
 - [LiterView](https://www.literview.com/) - Feed of new journal articles by social-science subfield, with a library for saved PDFs, highlights, and notes.
 - [Paper Digest](https://www.paperdigest.org/) - Generates literature reviews, paper summaries, and daily research digests with per-sentence citations.
+- [Paper Radar](https://github.com/Eliot5566/paper-radar) - Scores new arXiv, bioRxiv, and PubMed papers against plain-English interests and publishes daily pages and RSS.
 - [Paperguide](https://paperguide.ai/) - AI search across 200M papers with deep-research reports and reference management.
 - [Papers](https://papers.app.nz/) - GPU-accelerated semantic search linking each paper to its code, methods, and datasets.
 - [Perlego AI Researcher](https://www.perlego.com/ai-researcher) - Smart Search over 1M+ academic textbooks.
