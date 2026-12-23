@@ -118,7 +118,7 @@ Collect, organize, and format references.
 - [LitSource](https://litsource.net/) - Finds candidate papers for biomedical claims and checks reference lists against PubMed, Crossref and OpenAlex records.
 - [Paperpile](https://paperpile.com/) - Reference manager with native Google Docs and Word integration.
 - [Sourcely](https://sourcely.net/) - Paste text and find supporting academic sources, exporting in APA/MLA/Chicago/IEEE.
-- [veripaper](https://szzxli.github.io/veripaper/web/) - Open-source checker that flags nonexistent references in drafts; optionally judges claim support with your API key.
+- [VerifyCites](https://verifycites.com/papers/) - Open-source, in-browser checker that flags citations it cannot find, mismatched details, and retracted papers.
 - [Zotero](https://www.zotero.org/) - Open-source reference manager with web, desktop, and mobile clients.
 
 <a id="citation-networks--visualization"></a>
