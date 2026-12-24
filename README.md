@@ -106,6 +106,7 @@ Autonomous and semi-autonomous agents that plan, search, and synthesize.
 Chat with PDFs, summarize, and explain dense passages.
 
 - [Adobe Acrobat AI Assistant](https://www.adobe.com/acrobat/online/ai-chat-pdf.html) - In-PDF chat, summaries, and citation tracing inside Acrobat.
+- [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research) - AI research assistant in Zotero for finding papers, reading PDFs and checking citations.
 - [Anara](https://anara.com/) - AI workspace for PDFs and lectures with source-linked citations (formerly Unriddle).
 - [AskYourPDF](https://askyourpdf.com/) - Chat with PDFs, with ChatGPT and Zotero integrations.
 - [Bifolo](https://bifolo.com/use-cases/research-paper-translation) - Translates digital and scanned research PDFs while preserving layout, with side-by-side comparison and bilingual PDF export.
