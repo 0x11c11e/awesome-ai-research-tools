@@ -225,6 +225,7 @@ Speech-to-text, OCR, and audio/video understanding.
 - [Deepgram](https://www.deepgram.com/) - Speech-to-text and voice AI APIs including the multilingual Flux conversational model.
 - [Doc2X](https://doc2x.com/) - Converts PDFs and scans to Markdown, LaTeX or Word with formulas and tables intact, plus layout-preserving translation.
 - [Mathpix](https://mathpix.com/) - OCR for math, chemistry, tables, and handwriting; converts PDFs to LaTeX, Markdown, and DOCX.
+- [MartLLM](https://martllm.com/docs/quickstart) - OpenAI/Anthropic-compatible API and MCP server for speech, image and video models, with a per-call price ceiling.
 - [Otter.ai](https://otter.ai/) - Real-time meeting transcription with speaker recognition and chat over transcripts.
 - [Spirelight Transcription](https://students.spirelight.ai/en) - Interview transcription with speakers and timestamps, in-browser correction, Word/SRT export, and coding of passages for qualitative analysis.
 - [tl;dv](https://tldv.io/) - Auto-joining notetaker for Zoom, Meet, and Teams with summaries in 30+ languages.
