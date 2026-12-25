@@ -178,6 +178,7 @@ Drafting, language polishing, and formatting for academic writing.
 - [Paper Review](https://purplelink.llc/tools/paper-review/) - Pre-submission manuscript review by seven AI reviewers, with CrossRef reference checks and an annotated PDF.
 - [PaperClaw](https://marketplace.visualstudio.com/items?itemName=agnuxo1.paperclaw) - VS Code extension that drafts IMRaD manuscripts locally via Ollama with Semantic Scholar–cross-referenced citations and LaTeX export.
 - [Prism](https://openai.com/prism/) - Free AI-native LaTeX workspace for scientific writing, collaboration, literature search, and citation support.
+- [Research Partner](https://github.com/mhngu23/research-partner-agent) - Self-hosted Discord and Slack bot that reviews a member's paper draft and looks up each cited reference.
 - [ScholarCopilot](https://github.com/TIGER-AI-Lab/ScholarCopilot) - Generates academic prose and retrieves citations through a jointly trained language model.
 - [ScholarSpec](https://scholarspec.com/) - Formats Word manuscripts and theses to journal and university guidelines.
 - [Scientific Figure](https://scientificfigure.com/) - Draws scientific illustrations, graphical abstracts, plots, and conference posters from a text prompt, sketch, or PDF.
