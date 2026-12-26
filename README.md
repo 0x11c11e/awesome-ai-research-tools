@@ -226,6 +226,7 @@ Speech-to-text, OCR, and audio/video understanding.
 - [Doc2X](https://doc2x.com/) - Converts PDFs and scans to Markdown, LaTeX or Word with formulas and tables intact, plus layout-preserving translation.
 - [Mathpix](https://mathpix.com/) - OCR for math, chemistry, tables, and handwriting; converts PDFs to LaTeX, Markdown, and DOCX.
 - [Otter.ai](https://otter.ai/) - Real-time meeting transcription with speaker recognition and chat over transcripts.
+- [Panawe Interview to Draft Themes](https://panawe.com/en/tools/interview-analysis) - Transcribes a research interview and drafts themes and codes with quotes, speakers and timestamps to check.
 - [Spirelight Transcription](https://students.spirelight.ai/en) - Interview transcription with speakers and timestamps, in-browser correction, Word/SRT export, and coding of passages for qualitative analysis.
 - [tl;dv](https://tldv.io/) - Auto-joining notetaker for Zoom, Meet, and Teams with summaries in 30+ languages.
 - [Transkriptor](https://transkriptor.com/) - AI audio/video transcription in 100+ languages.
