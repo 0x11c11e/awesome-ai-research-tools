@@ -223,6 +223,7 @@ Speech-to-text, OCR, and audio/video understanding.
 
 - [AssemblyAI](https://www.assemblyai.com/) - Speech-to-text API with diarization, multilingual transcription, and audio understanding.
 - [Deepgram](https://www.deepgram.com/) - Speech-to-text and voice AI APIs including the multilingual Flux conversational model.
+- [Dicta](https://actnow.dev/dicta) - Paid Mac app for transcribing interviews on-device, with speaker labels, vocabulary sets, and SRT/Markdown/CSV export.
 - [Doc2X](https://doc2x.com/) - Converts PDFs and scans to Markdown, LaTeX or Word with formulas and tables intact, plus layout-preserving translation.
 - [Mathpix](https://mathpix.com/) - OCR for math, chemistry, tables, and handwriting; converts PDFs to LaTeX, Markdown, and DOCX.
 - [Otter.ai](https://otter.ai/) - Real-time meeting transcription with speaker recognition and chat over transcripts.
