@@ -169,6 +169,7 @@ Drafting, language polishing, and formatting for academic writing.
 
 - [Alfred Scholar](https://www.alfredscholar.com/) - Research workspace for paper Q&A with page-level quotes, literature matrices, and LaTeX writing with checked references.
 - [Bibby](https://trybibby.com/) - Online LaTeX editor with an AI agent that finds papers, checks citations against sources and reviews drafts.
+- [GrantPanel](https://grantpanel.ai/) - Mock review panel for grant proposals: three AI reviewers, a discussion, and revisions on the funder's criteria.
 - [Jenni AI](https://jenni.ai/) - Academic writing assistant with autocomplete grounded in your imported papers and built-in citation generation.
 - [Kvire](https://www.kvire.com/) - AI peer-reviewer for academic drafts that flags logical fallacies, hedging, and missing citations with corpus-backed evidence.
 - [Lex](https://lex.page/) - AI-assisted document editor for collaborative writing with grounded suggestions and editing commands.
