@@ -77,6 +77,7 @@ Search engines, databases, and feeds for finding relevant work.
 - [Vellum](https://vellum.samuelzhu.xyz) - CS and AI literature screening with verbatim excerpts and 60 free scientometric field guides.
 
 <a id="research-agents"></a>
+- [IPtorch](https://iptorch.com) - Mechanical prior-art patent search across 7.2M US (1976+) and EP (Dec 1978+) patents with quoted passages, PDF/DOCX/XLSX claim charts, and a free no-key MCP server (`https://iptorch.com/mcp/open`).
 
 ## Research Agents
 
