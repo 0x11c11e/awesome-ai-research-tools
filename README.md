@@ -93,6 +93,7 @@ Autonomous and semi-autonomous agents that plan, search, and synthesize.
 - [Jacobian](https://github.com/morluto/jacobian) - MCP server and Python library for exact mathematical computation and conjecture testing.
 - [Lune Research](https://luneresearch.com) - MCP server grounding agents in full-text peer-reviewed papers, with two-way citation trails and verbatim claim verification.
 - [MedResearch AI](https://medresearch-ai.org) - Medical research workspace that maps PubMed evidence, generates cited hypotheses with multi-agent critique, and archives auditable records.
+- [Novix](https://novix.science/) - Reconstructs experimental pipelines from papers and helps researchers compare reruns with published results.
 - [OpenDraft](https://github.com/federicodeponte/opendraft) - Open-source engine where AI agents research a topic and draft a cited paper from real academic sources.
 - [PaperQA2](https://github.com/Future-House/paper-qa) - Open-source RAG agent for high-accuracy Q&A over scientific PDFs with grounded citations.
 - [Researchzy](https://researchzy.com/) - Research agent on its own cloud machine: searches 250M papers, reads full texts, runs analyses, drafts write-ups.
