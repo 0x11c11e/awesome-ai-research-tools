@@ -134,6 +134,7 @@ Chat with PDFs, summarize, and explain dense passages.
 
 Collect, organize, and format references.
 
+- [Acurio](https://acurio.ch/en) - Checks each thesis citation against the uploaded source PDFs and shows the matching passage and page.
 - [ChatAcademia](https://www.chatacademia.com/) - Multi-database academic search agent across arXiv, PubMed, and Scholar with citation tools.
 - [Citation Format Checker](https://citationformatchecker.com) - Checks reference lists against APA 7, MLA 9, and Chicago 17, explaining each error and suggesting corrections.
 - [CitationLX](https://citationlx.online) - Repairs dataset and software citations against DataCite and Crossref records; free, in-browser, with BibTeX and RIS export.
@@ -279,7 +280,7 @@ Added since the May 2026 refresh:
 | Discovery             | AI-Powered-Literature-Review-Skills, ALMa, arXiv TLDR, HypePaper, Lit Review Outline, LiterView, LitSynth, Paper Radar, Papers, ResearchPal, SixSentences, TongXue MedResearch, Vellum |
 | Research agents       | AgentFEM MCP, arXiv MCP Server, AutoResearch, CatalystScience, Firecrawl Alexandria Research Index, Jacobian, Lune Research, MedResearch AI, OpenDraft, Researchzy, TheoremOS          |
 | Reading & Q&A         | Bifolo, Docr'd, Nujan, Omphalis, Onhand, OpiCalc Research, PaperFlow, SummarizePaper, TextFold, TwinRead                                                                               |
-| Citation & references | Citation Format Checker, CitationLX, Citely, LitSource, VerifyCites                                                                                                                    |
+| Citation & references | Acurio, Citation Format Checker, CitationLX, Citely, LitSource, VerifyCites                                                                                                            |
 | Citation networks     | Paper Lineage                                                                                                                                                                          |
 | Writing & editing     | Alfred Scholar, Bibby, Multilo, Oleafly, Overleaf MCP, Paper Review, ScholarCopilot, ScholarSpec, Scientific Figure                                                                    |
 | AI humanizers         | EndSchool, humanize-mba-text-skill, HumanPen                                                                                                                                           |
