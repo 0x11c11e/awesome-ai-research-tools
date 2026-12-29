@@ -83,6 +83,7 @@ Search engines, databases, and feeds for finding relevant work.
 Autonomous and semi-autonomous agents that plan, search, and synthesize.
 
 - [AgentFEM MCP](https://github.com/haoming-luo/agentfem-mcp) - MCP server for creating, validating, running, and inspecting local finite-element projects through AI assistants.
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) team chat workspace for coordinating local coding and research agents (Claude Code, Codex, OpenCode, Cursor CLI) in shared channels while keeping datasets, repos, and credentials local.
 - [arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) - MCP server giving LLM clients arXiv search, paper download/read, and Semantic Scholar citation lookups.
 - [AutoResearch](https://autoresearch.me/en/) - Takes a research question through literature search, code, experiments and a paper draft; private beta by application.
 - [BGPT](https://bgpt.pro/) - REST/Python and MCP scientific-paper search returning structured full-text evidence: methods, limitations, conflicts of interest, and quality scores.
