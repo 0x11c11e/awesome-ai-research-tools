@@ -228,6 +228,7 @@ Speech-to-text, OCR, and audio/video understanding.
 - [Otter.ai](https://otter.ai/) - Real-time meeting transcription with speaker recognition and chat over transcripts.
 - [Spirelight Transcription](https://students.spirelight.ai/en) - Interview transcription with speakers and timestamps, in-browser correction, Word/SRT export, and coding of passages for qualitative analysis.
 - [tl;dv](https://tldv.io/) - Auto-joining notetaker for Zoom, Meet, and Teams with summaries in 30+ languages.
+- [TranscriptWorks](https://transcriptworks.com/interview-transcription) - Free interview transcription in almost any language, no sign-up.
 - [Transkriptor](https://transkriptor.com/) - AI audio/video transcription in 100+ languages.
 
 <a id="open-datasets--apis"></a>
