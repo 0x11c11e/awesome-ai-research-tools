@@ -139,6 +139,7 @@ Collect, organize, and format references.
 - [CitationLX](https://citationlx.online) - Repairs dataset and software citations against DataCite and Crossref records; free, in-browser, with BibTeX and RIS export.
 - [Citely](https://citely.ai/) - AI citation checker and academic source finder for verifying references and claims.
 - [CiteMe](https://citeme.app/) - AI citation generator searching 8+ databases (OpenAlex, PubMed, Semantic Scholar) in 40+ styles, with Word/Docs add-ins.
+- [Citeproof](https://github.com/forrestsweet/citeproof) - Markdown citation extractor with conservative HTTP, DOI, arXiv, and exact quote checks.
 - [LitSource](https://litsource.net/) - Finds candidate papers for biomedical claims and checks reference lists against PubMed, Crossref and OpenAlex records.
 - [Paperpile](https://paperpile.com/) - Reference manager with native Google Docs and Word integration.
 - [Sourcely](https://sourcely.net/) - Paste text and find supporting academic sources, exporting in APA/MLA/Chicago/IEEE.
