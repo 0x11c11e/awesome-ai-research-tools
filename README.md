@@ -98,6 +98,7 @@ Autonomous and semi-autonomous agents that plan, search, and synthesize.
 - [Researchzy](https://researchzy.com/) - Research agent on its own cloud machine: searches 250M papers, reads full texts, runs analyses, drafts write-ups.
 - [Stanford STORM](https://github.com/stanford-oval/storm) - LLM knowledge-curation system that researches a topic and writes a Wikipedia-style report with citations.
 - [TheoremOS](https://theoremos.huggingmath.com/en/) - Workbench for guiding Lean 4 proof agents through editable plans and inspecting failed candidates.
+- [Yila AI](https://yila.ai/) - Academic research workspace combining literature synthesis, 300/600 DPI multi-panel figure layout, publisher AI-policy guides, free zero-login Crossref/qPCR/Kaplan-Meier web tools, and an OAuth Academic MCP server (freemium; credit-metered search, verification, and figure generation).
 
 <a id="reading--paper-qa"></a>
 
