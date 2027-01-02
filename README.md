@@ -263,6 +263,7 @@ Curated guides and trackers cataloguing AI tools and methodologies for research.
 
 - [AI Science Tracker](https://aisciencetracker.org/) - Open catalog of AI-enabled scientific discoveries, each linked to its original source, with API and MCP server.
 - [Generative AI Product Tracker (Ithaka S+R)](https://sr.ithaka.org/our-work/generative-ai-product-tracker/) - Living Airtable tracker of generative-AI products marketed to higher-ed teaching, learning, and research.
+- [LabBench Index](https://labbench-index.vercel.app/) - Directory of STEM writing, LaTeX, citation, developer AI, and MCP tools with pricing from official sources.
 - [MIDAS Generative AI for Research Guide](https://midas.umich.edu/research/generative-ai-hub/generative-ai-for-research-guide/) - University of Michigan curated guide to GenAI tools for literature search, analysis, and ideation.
 - [Systematic Review Toolbox](https://systematicreviewtools.com/) - Searchable catalogue of 235+ tools supporting systematic reviews and evidence synthesis.
 
