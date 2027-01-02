@@ -135,6 +135,7 @@ Chat with PDFs, summarize, and explain dense passages.
 Collect, organize, and format references.
 
 - [ChatAcademia](https://www.chatacademia.com/) - Multi-database academic search agent across arXiv, PubMed, and Scholar with citation tools.
+- [CheckYourDraft](https://checkyourdraft.com/) - Checks thesis and paper references against eight scholarly databases, flags hallucinated or outdated citations, reviews AI-written passages.
 - [Citation Format Checker](https://citationformatchecker.com) - Checks reference lists against APA 7, MLA 9, and Chicago 17, explaining each error and suggesting corrections.
 - [CitationLX](https://citationlx.online) - Repairs dataset and software citations against DataCite and Crossref records; free, in-browser, with BibTeX and RIS export.
 - [Citely](https://citely.ai/) - AI citation checker and academic source finder for verifying references and claims.
